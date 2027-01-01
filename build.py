@@ -78,7 +78,11 @@ def read_ipa(url):
     with zipfile.ZipFile(io.BufferedReader(remote, 1 << 17)) as z:
         name = next(n for n in z.namelist()
                     if re.fullmatch(r"Payload/[^/]+\.app/Info\.plist", n))
-        info = plistlib.loads(z.read(name))
+        raw = z.read(name)
+        if not raw.startswith(b"bplist"):
+            # Apple accepts "--" inside XML comments, Python's parser doesn't.
+            raw = re.sub(rb"<!--.*?-->", b"", raw, flags=re.S)
+        info = plistlib.loads(raw)
     date = parsedate_to_datetime(remote.modified) if remote.modified else None
     return info, remote.size, date
 
