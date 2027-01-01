@@ -1575,6 +1575,35 @@
       ]
     },
     {
+      "name": "Half-Life 2",
+      "bundleIdentifier": "com.dfilin787.hl2ios",
+      "developerName": "dfilin787",
+      "localizedDescription": "An unofficial port of Half-Life 2 with touch controls. The game files aren't included, so you need your own Steam copy.\n\nSetup:\n1. On your PC, right-click Half-Life 2 in Steam, then choose Properties > Betas > steam_legacy. The current version won't display correctly.\n2. When it finishes downloading, open the game's folder and copy the hl2 and platform folders into this app's folder in the Files app. They take about 5 GB.\n3. Open the app and press Start.",
+      "iconURL": "https://github.com/dfilin787.png",
+      "subtitle": "Half-Life 2, with touch controls.",
+      "category": "games",
+      "tintColor": "#F08C00",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Used for Bluetooth game controller support.",
+          "NSBluetoothPeripheralUsageDescription": "Used for Bluetooth game controller support.",
+          "NSMicrophoneUsageDescription": "Used for voice chat on multiplayer servers.",
+          "NSMotionUsageDescription": "Used for motion-based look/aim controls."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-15T15:27:40Z",
+          "downloadURL": "https://github.com/dfilin787/hl2-ios-port/releases/download/v1.1/game-hl2-hl2.ipa",
+          "size": 20111837,
+          "buildVersion": "1",
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
       "name": "Raze",
       "bundleIdentifier": "io.github.sithewok13.raze",
       "developerName": "sithewok13-dev",
