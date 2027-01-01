@@ -1,0 +1,693 @@
+{
+  "source": {
+    "name": "Little Megasource",
+    "identifier": "io.github.littlemegasource",
+    "subtitle": "Good sideloads, one source.",
+    "description": "Emulators, tools and games gathered from their developers' own releases.",
+    "tintColor": "#3B6FE0",
+    "featuredApps": [
+      "com.kdt.livecontainer",
+      "com.stik.stikdebug",
+      "com.utmapp.UTM"
+    ]
+  },
+  "apps": [
+    {
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "from": "https://github.com/LiveContainer/LiveContainer/releases/download/1.0/apps.json",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "com.stik.stikdebug",
+      "from": "https://stikdebug.xyz/index.json",
+      "category": "developer"
+    },
+    {
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "from": "https://raw.githubusercontent.com/claration/Feather/main/app-repo.json",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "com.utmapp.UTM",
+      "from": "https://alt.getutm.app",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "from": "https://alt.getutm.app",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "from": "https://provenance-emu.com/apps.json",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "from": "https://altstore.oatmealdome.me",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.chachirie.FlycastiOS",
+      "from": "https://raw.githubusercontent.com/chachillie/Flycast-iOS/main/flycast-ios.json",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.stik.StikNES",
+      "from": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sidecommunity.json",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.example.mame4ios",
+      "from": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sidecommunity.json",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "net.namedfork.minivmac",
+      "from": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sidecommunity.json",
+      "category": "games",
+      "repo": "zydeco/minivmac4ios",
+      "asset": "minivmac4ios-[\\d.]+\\.ipa"
+    },
+    {
+      "bundleIdentifier": "org.angelauramc.amethyst",
+      "from": "https://alt.crystall1ne.dev",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.geode.launcher",
+      "from": "https://ios-repo.geode-sdk.org/altsource/main.json",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "from": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sidecommunity.json",
+      "category": "games",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/latest/download/VCMI-iOS.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "from": "https://raw.githubusercontent.com/Aidoku/Aidoku/altstore/apps.json",
+      "category": "entertainment"
+    },
+    {
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "from": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sidecommunity.json",
+      "category": "utilities",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/latest/download/iTorrent.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.zurac.OldOS",
+      "from": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sidecommunity.json",
+      "category": "entertainment"
+    },
+    {
+      "bundleIdentifier": "com.willfaust.madeora",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "Madeira",
+      "developerName": "willfaust",
+      "repo": "willfaust/Madeira",
+      "subtitle": "Windows PC games on iPhone.",
+      "localizedDescription": "Runs Windows PC games on your iPhone or iPad using FEX, Wine and DXMT. Experimental, needs iOS 18 or later. Bring your own games.",
+      "iconURL": "https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#4455AA",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.husk.app",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "Husk",
+      "developerName": "Leviidev",
+      "repo": "Leviidev/Husk",
+      "subtitle": "Android on iPhone.",
+      "localizedDescription": "Runs Android apps and games on your iPhone. Experimental, needs iOS 15.5 or later.",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Husk/main/src/app/Husk/Assets.xcassets/AppIcon.appiconset/Icon-Default.png",
+      "tintColor": "#3DAA6D",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "com.henge.app",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "Henge",
+      "developerName": "Leviidev",
+      "repo": "Leviidev/Henge",
+      "subtitle": "macOS on iPhone and iPad.",
+      "localizedDescription": "An experimental way to run macOS on iPhone and iPad. Needs iOS 17 or later and a lot of free storage.",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png",
+      "tintColor": "#8E8E93",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "app.ish.iSH",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "iSH",
+      "developerName": "ish-app",
+      "repo": "ish-app/ish",
+      "subtitle": "A Linux shell.",
+      "localizedDescription": "An Alpine Linux shell on iOS. This follows the newest build, which may be less stable than the App Store version.",
+      "iconURL": "https://raw.githubusercontent.com/ish-app/ish/master/app/Icons/icon.png",
+      "tintColor": "#222222",
+      "category": "developer"
+    },
+    {
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "Code App",
+      "developerName": "thebaselab",
+      "repo": "thebaselab/codeapp",
+      "subtitle": "Desktop-style code editor.",
+      "localizedDescription": "A code editor with Git, a terminal and language runtimes built in.",
+      "iconURL": "https://github.com/thebaselab.png",
+      "tintColor": "#007ACC",
+      "category": "developer"
+    },
+    {
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "from": "https://github.com/minh-ton/reynard-browser/releases/latest/download/source.json",
+      "name": "Reynard Browser",
+      "developerName": "minh-ton",
+      "repo": "minh-ton/reynard-browser",
+      "subtitle": "A browser on Firefox's engine.",
+      "localizedDescription": "A web browser that uses Gecko, Firefox's engine, and supports Firefox add-ons. Beta, works on iOS 13 and later.",
+      "iconURL": "https://raw.githubusercontent.com/minh-ton/reynard-browser/main/browser/Reynard/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "#E8672C",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "com.aigch.OpenParsec",
+      "name": "OpenParsec",
+      "developerName": "NearFrame",
+      "repo": "NearFrame/OpenParsec",
+      "subtitle": "Stream your PC.",
+      "localizedDescription": "An open-source Parsec client for playing and using your PC from your iPhone or iPad. Not affiliated with Parsec.",
+      "iconURL": "https://raw.githubusercontent.com/NearFrame/OpenParsec/main/OpenParsec/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#6C5CE7",
+      "category": "utilities",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/latest/download/OpenParsec.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "Lolendor.LBox",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "LBox",
+      "developerName": "Lolendor",
+      "repo": "Lolendor/LBox",
+      "subtitle": "Source manager for LiveContainer.",
+      "localizedDescription": "Browses sources, downloads apps and puts them straight into LiveContainer. Needs iOS 17.6 or later.",
+      "iconURL": "https://raw.githubusercontent.com/Lolendor/LBox/main/screenshots/lbox_icon.jpg",
+      "tintColor": "#5856D6",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "stream.yattee.app",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "Yattee 2 (Beta)",
+      "developerName": "Yattee",
+      "repo": "yattee/yattee",
+      "subtitle": "Private video player.",
+      "localizedDescription": "A privacy-focused video player that connects to your own server or to Invidious and Piped. Beta, needs iOS 18 or later.",
+      "iconURL": "https://raw.githubusercontent.com/yattee/yattee/main/Yattee/Assets.xcassets/AppIconPreview.imageset/AppIconPreview@3x.png",
+      "tintColor": "#FF375F",
+      "category": "entertainment"
+    },
+    {
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "Paperback",
+      "developerName": "Paperback",
+      "repo": "Paperback-iOS/app",
+      "subtitle": "Ad-free comic and manga reader.",
+      "localizedDescription": "A comic and manga reader that works with Komga and third-party extensions.",
+      "iconURL": "https://github.com/Paperback-iOS.png",
+      "tintColor": "#FF9F0A",
+      "category": "entertainment"
+    },
+    {
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "PPSSPP",
+      "developerName": "Henrik Rydgard",
+      "repo": "hrydgard/ppsspp",
+      "subtitle": "PSP emulator.",
+      "localizedDescription": "The well-known PSP emulator. Bring your own games.",
+      "iconURL": "https://raw.githubusercontent.com/hrydgard/ppsspp/master/ios/assets.xcassets/AppIcon.appiconset/icon_backfill_1024.png",
+      "tintColor": "#1ABC9C",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "from": "https://github.com/laincat/AltStore/releases/download/latest/apps.json",
+      "name": "Manic EMU",
+      "developerName": "Manic EMU",
+      "repo": "Manic-EMU/ManicEMU",
+      "subtitle": "All-in-one retro emulator.",
+      "localizedDescription": "An emulator for many retro consoles in one app. This is the sideload build with JIT support.",
+      "iconURL": "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/ManicEmu/ManicEmu/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "#E0393E",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.armsx3.ARMSX3",
+      "from": "https://github.com/laincat/AltStore/releases/download/latest/apps.json",
+      "name": "ARMSX3 (Preview)",
+      "developerName": "ARMSX2",
+      "repo": "ARMSX2/ARMSX3",
+      "subtitle": "PS3 emulator, early preview.",
+      "localizedDescription": "An early PS3 emulator based on RPCS3. Needs iOS 17.4 or later, JIT, a recent chip, and your own system software and games.",
+      "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX3/ios-0.0.5/ios/app/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#2F6FDE",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.jevon.pocket8",
+      "from": "https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json",
+      "name": "Pocket8",
+      "developerName": "Jevon Lipsey",
+      "repo": "jevonlipsey/pico-ios",
+      "subtitle": "PICO-8 cartridge player.",
+      "localizedDescription": "Plays PICO-8 cartridges with touch controls and save states.",
+      "iconURL": "https://raw.githubusercontent.com/jevonlipsey/pico-ios/main/ios/App/App/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "#FF77A8",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.diasurgical.devilutionx",
+      "name": "DevilutionX",
+      "developerName": "diasurgical",
+      "repo": "diasurgical/devilutionX",
+      "subtitle": "Diablo on iPhone.",
+      "localizedDescription": "A modern engine for the original Diablo and Hellfire. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/diasurgical/devilutionX/master/Packaging/resources/icon.png",
+      "tintColor": "#A32020",
+      "category": "games",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/diasurgical/devilutionX/releases/latest/download/devilutionx-ios.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.alexbatalov.fallout-ce",
+      "name": "Fallout CE",
+      "developerName": "alexbatalov",
+      "repo": "alexbatalov/fallout1-ce",
+      "subtitle": "Fallout on iPhone.",
+      "localizedDescription": "An open-source engine for the original Fallout. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/alexbatalov/fallout1-ce/main/os/ios/AppIcon.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#6B8E23",
+      "category": "games",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/alexbatalov/fallout1-ce/releases/latest/download/fallout-ce-ios.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.alexbatalov.fallout2-ce",
+      "name": "Fallout 2 CE",
+      "developerName": "alexbatalov",
+      "repo": "alexbatalov/fallout2-ce",
+      "subtitle": "Fallout 2 on iPhone.",
+      "localizedDescription": "An open-source engine for Fallout 2. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/alexbatalov/fallout2-ce/main/os/ios/AppIcon.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#6B8E23",
+      "category": "games",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/alexbatalov/fallout2-ce/releases/latest/download/fallout2-ce-ios.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.litchie.idosgames",
+      "from": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sidecommunity.json",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.adriweb.firebird-emu",
+      "from": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sidecommunity.json",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "com.yoshisuga.activeGS",
+      "from": "https://raw.githubusercontent.com/SideStore/Community-Source/main/sidecommunity.json",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.rebelancap.vkquake",
+      "from": "https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json",
+      "repo": "rebelancap/vkQuake-ios",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.rebelancap.q2repro",
+      "from": "https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json",
+      "repo": "rebelancap/q2repro-ios",
+      "category": "games",
+      "name": "Quake II (q2repro)"
+    },
+    {
+      "bundleIdentifier": "com.rebelancap.quake3e",
+      "from": "https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json",
+      "repo": "rebelancap/quake3e-ios",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.rebelancap.openq4",
+      "from": "https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json",
+      "repo": "rebelancap/openQ4-ios",
+      "category": "games",
+      "name": "Quake 4 (openQ4)"
+    },
+    {
+      "bundleIdentifier": "com.rebelancap.apotris",
+      "from": "https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json",
+      "repo": "rebelancap/apotris-ios",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "io.github.sithewok13.doom",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/packaging/ios/altstore-source.json",
+      "repo": "sithewok13-dev/UZDoom",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.sithewok.doom3",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/doom3-ios/ios/altsource.json",
+      "repo": "sithewok13-dev/doom3-ios",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "io.github.sithewok13.wolf3d",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/ECWolf/ios/packaging/ios/altstore-source.json",
+      "repo": "sithewok13-dev/ECWolf",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.sithewok.xash3d",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/scripts/ios/altstore-source.json",
+      "repo": "sithewok13-dev/xash3d-fwgs",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "io.github.sithewok13.raze",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/ios/altstore-source.json",
+      "repo": "sithewok13-dev/Raze-iOS-",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "io.github.sithewok13.serioussam.fe",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/altsource.json",
+      "repo": "sithewok13-dev/SeriousSamClassic",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "io.github.sithewok13.serioussam.se",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/altsource.json",
+      "repo": "sithewok13-dev/SeriousSamClassic",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "io.github.sithewok13.keen",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/packaging/ios/altstore-source.json",
+      "repo": "sithewok13-dev/Commander-Genius",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.sithewok.darkforces",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/packaging/ios/altstore-source.json",
+      "repo": "sithewok13-dev/TheForceEngine",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "org.openjkdf2.openjkdf2",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/HEAD/packaging/ios/altstore-source.json",
+      "repo": "sithewok13-dev/OpenJKDF2-iOS",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "org.openjkdf2.openjkdf2.mots",
+      "from": "https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/HEAD/packaging/ios/altstore-source.json",
+      "repo": "sithewok13-dev/OpenJKDF2-iOS",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "com.rushhours.app",
+      "from": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/sidestore-source.json",
+      "repo": "ekomlenovic/rush_hour_ios_android",
+      "category": "games"
+    },
+    {
+      "bundleIdentifier": "software.iridium",
+      "from": "https://raw.githubusercontent.com/intraducine/iridium/main/altstore/stable.json",
+      "repo": "intraducine/iridium",
+      "category": "games",
+      "subtitle": "Windows and console games."
+    },
+    {
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "from": "https://github.com/ResistanceTo/MiniWatts/releases/latest/download/apps.json",
+      "repo": "ResistanceTo/MiniWatts",
+      "category": "utilities"
+    },
+    {
+      "bundleIdentifier": "com.opend2k.app",
+      "name": "OpenD2K",
+      "developerName": "OpenD2K",
+      "repo": "OpenD2K/opend2k",
+      "subtitle": "Dune 2000, rebuilt.",
+      "localizedDescription": "An open-source rebuild of Dune 2000. Needs iOS 17 or later and your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/OpenD2K/opend2k/HEAD/assets/icon/png/opend2k-square-1024.png",
+      "tintColor": "#C98A3B",
+      "category": "games",
+      "asset": "OpenD2K-[\\d.]+-ios-unsigned\\.ipa"
+    },
+    {
+      "bundleIdentifier": "org.openaok.game",
+      "name": "OpenAoK",
+      "developerName": "Zaydme",
+      "repo": "Zaydme/openaok",
+      "subtitle": "Age of Empires II engine.",
+      "localizedDescription": "An open-source engine for Age of Empires II: The Age of Kings. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/Zaydme/openaok/HEAD/docs/public/images/logo.png",
+      "tintColor": "#8B5A2B",
+      "category": "games",
+      "asset": "OpenAoK-v[\\d.]+\\.ipa"
+    },
+    {
+      "bundleIdentifier": "com.chrissotraidis.ratouch",
+      "name": "RAtouch",
+      "developerName": "chrissotraidis",
+      "repo": "chrissotraidis/ratouch",
+      "subtitle": "Red Alert, made for iPad.",
+      "localizedDescription": "The original Red Alert engine with touch controls. Designed for iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/ratouch/HEAD/apple/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#B22222",
+      "category": "games",
+      "asset": "RAtouch-v[\\d.]+-unsigned\\.ipa"
+    },
+    {
+      "bundleIdentifier": "org.peonpad.ios",
+      "name": "PeonPad (Preview)",
+      "developerName": "chrissotraidis",
+      "repo": "chrissotraidis/peonpad",
+      "subtitle": "Warcraft II, made for iPad.",
+      "localizedDescription": "Warcraft II on the Stratagus engine, with touch controls. Designed for iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/peonpad/HEAD/platform/apple/ios/PeonPadAssets.xcassets/AppIcon.appiconset/PeonPadIcon.png",
+      "tintColor": "#3E7C3A",
+      "category": "games",
+      "asset": "PeonPad-.*-unsigned\\.ipa"
+    },
+    {
+      "bundleIdentifier": "com.chrissotraidis.caesarpad",
+      "name": "CaesarPad (Preview)",
+      "developerName": "chrissotraidis",
+      "repo": "chrissotraidis/caesarpad",
+      "subtitle": "Caesar III, made for iPad.",
+      "localizedDescription": "Caesar III on the open-source Augustus engine, with touch controls. Designed for iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/caesarpad/HEAD/assets/ios/AppIcon.png",
+      "tintColor": "#9C2F2F",
+      "category": "games",
+      "asset": "CaesarPad-.*-unsigned\\.ipa"
+    },
+    {
+      "bundleIdentifier": "com.chrissotraidis.emeraldtablet",
+      "name": "Emerald Tablet (Preview)",
+      "developerName": "chrissotraidis",
+      "repo": "chrissotraidis/emeraldtablet",
+      "subtitle": "Pharaoh, best on iPad.",
+      "localizedDescription": "Pharaoh and Cleopatra on the open-source Akhenaten engine, with touch controls. Best on iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/emeraldtablet/HEAD/assets/ios/AppIcon.png",
+      "tintColor": "#1F8A70",
+      "category": "games",
+      "asset": "EmeraldTablet-.*-unsigned\\.ipa"
+    },
+    {
+      "bundleIdentifier": "com.chrissotraidis.daggerpad",
+      "name": "DaggerPad (Preview)",
+      "developerName": "chrissotraidis",
+      "repo": "chrissotraidis/daggerpad",
+      "subtitle": "Daggerfall, made for iPad.",
+      "localizedDescription": "The Elder Scrolls II: Daggerfall through Daggerfall Unity, with touch controls. Designed for iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/daggerpad/HEAD/Assets/Brand/DaggerPadAppIcon.png",
+      "tintColor": "#6B4E9B",
+      "category": "games",
+      "asset": "DaggerPad-.*-unsigned\\.ipa"
+    },
+    {
+      "bundleIdentifier": "sh.ppy.osulazer",
+      "name": "osu!",
+      "developerName": "ppy",
+      "repo": "ppy/osu",
+      "subtitle": "Rhythm is just a tap away.",
+      "localizedDescription": "The free rhythm game, in its official iOS build.",
+      "iconURL": "https://raw.githubusercontent.com/ppy/osu/HEAD/osu.iOS/AppIcon60x60@2x.png",
+      "tintColor": "#FF66AA",
+      "category": "games",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/ppy/osu/releases/latest/download/osu.iOS.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "dev.playport.app",
+      "name": "Playport",
+      "developerName": "playportdev",
+      "repo": "playportdev/playport",
+      "subtitle": "PC games, no streaming.",
+      "localizedDescription": "Runs Windows games on a stock iPhone. Experimental, needs iOS 26 or later. Bring your own games.",
+      "iconURL": "https://raw.githubusercontent.com/playportdev/playport/HEAD/app/Icon/AppIcon.png",
+      "tintColor": "#3B6FE0",
+      "category": "games",
+      "asset": "Playport-[\\d.]+\\.ipa"
+    },
+    {
+      "bundleIdentifier": "dev.linuxrunner.app",
+      "name": "LinuxRunner",
+      "developerName": "mxhm11cr",
+      "repo": "mxhm11cr/LinuxRunner",
+      "subtitle": "Linux apps and desktops.",
+      "localizedDescription": "Runs ARM64 Linux apps and full desktops on iPhone and iPad.",
+      "iconURL": "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/HEAD/app/Assets.xcassets/AppIcon.appiconset/Icon60x60@3x.png",
+      "tintColor": "#F0A500",
+      "category": "utilities",
+      "asset": "LinuxRunner-[\\d.]+-build\\d+\\.ipa"
+    },
+    {
+      "bundleIdentifier": "com.mafty.dukex",
+      "name": "DukeX",
+      "developerName": "MaftyManicEMU",
+      "repo": "MaftyManicEMU/DukeX",
+      "subtitle": "Original Xbox emulator.",
+      "localizedDescription": "An experimental original Xbox emulator built from xemu. Bring your own system files and games.",
+      "iconURL": "https://raw.githubusercontent.com/MaftyManicEMU/DukeX/HEAD/altsource/assets/dukex-icon.png",
+      "tintColor": "#4CAF50",
+      "category": "games",
+      "asset": "DukeX\\.v[\\d.]+\\.ipa"
+    },
+    {
+      "bundleIdentifier": "com.twindesk.ios",
+      "name": "TwinDesk",
+      "developerName": "InukaAsith",
+      "repo": "InukaAsith/TwinDesk",
+      "subtitle": "Computers and phone, one desk.",
+      "localizedDescription": "Shares your mouse, keyboard, files, clipboard and screens between your computers and iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/HEAD/.github/assets/icon.png",
+      "tintColor": "#5B7CFA",
+      "category": "utilities",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/latest/download/TwinDesk.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.eeman1113.macremote",
+      "name": "MacRemote",
+      "developerName": "Eeman1113",
+      "repo": "Eeman1113/MacRemote",
+      "subtitle": "Control your Mac.",
+      "localizedDescription": "A touchpad, keyboard and media remote for your Mac over local Wi-Fi. Needs iOS 26.1 or later and a Mac.",
+      "iconURL": "https://raw.githubusercontent.com/Eeman1113/MacRemote/HEAD/Apps/iOS/Support/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#6E6E73",
+      "category": "utilities",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Eeman1113/MacRemote/releases/latest/download/MacRemote.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.miketigas.OnionBrowser",
+      "name": "Onion Browser",
+      "developerName": "Mike Tigas and Guardian Project",
+      "repo": "OnionBrowser/OnionBrowser",
+      "subtitle": "Browse through Tor.",
+      "localizedDescription": "A web browser that uses Tor for more privacy. Also on the App Store.",
+      "iconURL": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/HEAD/Resources/Media.xcassets/icon-onion-browser.imageset/appicon_256.png",
+      "tintColor": "#7D4698",
+      "category": "utilities",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/OnionBrowser/OnionBrowser/releases/latest/download/OnionBrowser.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.dddevid.musly",
+      "name": "Musly",
+      "developerName": "dddevid",
+      "repo": "dddevid/Musly",
+      "subtitle": "Self-hosted music player.",
+      "localizedDescription": "Plays music from your own server, web streams and local files.",
+      "iconURL": "https://raw.githubusercontent.com/dddevid/Musly/HEAD/assets/Musly%20Icon.png",
+      "tintColor": "#E0435C",
+      "category": "entertainment",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/dddevid/Musly/releases/latest/download/musly-ios.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "com.nohitdev.minidisc",
+      "name": "Minidisc",
+      "developerName": "Loriage",
+      "repo": "Loriage/Minidisc",
+      "subtitle": "Navidrome and Subsonic player.",
+      "localizedDescription": "A music player for your local files and for Navidrome, Subsonic and OpenSubsonic servers. Needs iOS 26.1 or later.",
+      "iconURL": "https://raw.githubusercontent.com/Loriage/Minidisc/HEAD/assets/app-icon.png",
+      "tintColor": "#4A90D9",
+      "category": "entertainment",
+      "versions": [
+        {
+          "downloadURL": "https://github.com/Loriage/Minidisc/releases/latest/download/Minidisc.ipa"
+        }
+      ]
+    },
+    {
+      "bundleIdentifier": "app.molinete.aerio",
+      "name": "AerioTV",
+      "developerName": "jonzey231",
+      "repo": "jonzey231/AerioTV",
+      "subtitle": "Player for your own IPTV.",
+      "localizedDescription": "Plays live TV from servers and playlists that you set up. Comes with no channels. Needs iOS 18 or later.",
+      "iconURL": "https://raw.githubusercontent.com/jonzey231/AerioTV/HEAD/SupportingFiles/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+      "tintColor": "#2D9CDB",
+      "category": "entertainment",
+      "asset": "Aerio_iOS_[\\d.]+\\.ipa"
+    }
+  ]
+}

@@ -1,0 +1,2472 @@
+{
+  "name": "Little Megasource",
+  "identifier": "io.github.littlemegasource",
+  "subtitle": "Good sideloads, one source.",
+  "description": "Emulators, tools and games gathered from their developers' own releases.",
+  "tintColor": "#3B6FE0",
+  "featuredApps": [
+    "com.kdt.livecontainer",
+    "com.stik.stikdebug",
+    "com.utmapp.UTM"
+  ],
+  "sourceURL": "https://raw.githubusercontent.com/adoreramenn/LittleMegasource/main/apps.json",
+  "apps": [
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer Team",
+      "localizedDescription": "Run iOS apps without actually installing them!",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/AppIcon1024.png",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "category": "utilities",
+      "tintColor": "#0784FC",
+      "screenshots": [
+        "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/screenshots/1.png"
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      },
+      "versions": [
+        {
+          "version": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "buildVersion": "3.8.0",
+          "localizedDescription": "LiveContainer 3.8.0\r \n> [!Warning]\r\n> The standalone version requires SideStore 0.6.2+ or AltStore 2.2.1+ for installation.\r\n> To install LiveContainer with built-in SideStore (\"LiveContainer+SideStore.ipa\"), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r \nNew Features\r \nStorage Management\r \n• Added a new storage management view with a breakdown of app bundles, containers, temporary files, app group data, tweaks, and other files. (Hidden apps' size is included in \"other\" section until unlocked)\r\n• Added per-app storage details, including app bundle size, container sizes, and last-used date.\r\n• Added actions to clean temporary files and caches, including guest app caches and LiveContainer's own caches.\r \nMultiple LiveContainers\r\n• Added configurable launch priority for multiple LiveContainer instances, making shared-app shortcuts choose available instances in the order you prefer. (1367)\r \nShare to Apps in LiveContainer\r\nAdded a share extension to LiveContainer. When you share a URL or a file from iOS's share sheet, LiveContainer will ask which app you would like to open the URL/file in, so the old share to LiveContainer shortcut method is no longer needed. When an ipa file is shared in this way, LiveContainer will ask if you want to install it in LiveContainer or in the built-in SideStore (if installed) (1357)\r \nMultitasking\r \n• Added per-app multitask preferences. Each app can now follow the global setting, always launch in multitask mode, or avoid multitask mode. (1208)\r\n• Improved multitask dock behavior: the dock can be made smaller, hidden more cleanly, and has improved padding. (1228, 1250)\r\n• Added more multitask window animations and improved native-window scene handling.\r\n• URL schemes and \"open-url\" payloads can be passed to already-running multitask apps and native windows.\r \nJIT\r\n• Added StosDebug support as a JIT enabler.\r \nTweakLoader\r\nYou can now disable tweaks in the \"Tweaks\" page in LiveContainer's UI. by @SAOMDVN\r \nImprovements\r\n• Added support for manually setting a container's IDFV. (1194)\r\n• IDFV spoofing works even when Tweakloader is not loaded.\r\n• Reworked signing logic for tweaks and app installation, with multithreaded signing support.\r\n• Download alerts now block tab switching while a download is in progress.\r\n• Crash reports are shown in a sheet instead of a large alert for better performance on newer iOS versions.\r\n• Add a \"Clear Notification\" button (1388)\r\n• Added some popular NSBonjourServices keys so apps can discover AirPlay devices and remote pairing pairable hosts in the local network. (1417)\r \nBug Fixes\r \n• Fixed \"livecontainer://open-url\" dropping the deep link when launching an app from a cold start. (1339)\r\n• Fixed the Add to Home Screen menu failing or behaving incorrectly by replacing the SwiftUI context menu implementation. (1209)\r\n• Fixed a crash when opening Container Preferences if the app did not contain an \"en.lproj\" path. (1239)\r\n• Fixed apps and AltStore sources not being searchable in some cases. (1365, 1368)\r\n• Fixed converting a shared app back to private after aborting an install with the same bundle identifier, which could leave stale container state behind. (1347)\r\n• Fixed shortcuts and JIT flows getting stuck on a busy LiveContainer instance instead of using another available instance. (1386)\r\n• Fixed file picker not workings for some apps because Tweakloader is not loaded after enabling \"Hide LiveContainer from dyld API\". (1430)\r\n• Fixed several app launch compatibility issues on iOS 26.5 beta, and some multitask/JIT app launches. (1300, 1310, 1329)\r\n• Fixed multitask keyboard focus issues on iOS 17.4+, including cases where the keyboard would not appear, Passwords would immediately close, or video playback would freeze in multitask mode. (1402, 844, 870)\r\n• Added support for iOS 27 developer beta. (1394, 1417, 1416)\r\n• Fix background downloads in multitask apps (choosing \"Keep App Extensions (Register App ID for Each Extension)\" is required). (1415)\r \nLocalization\r \n• Updated translations. Added Spanish translation by @Deci8BelioS\r \nCredits\r \nThanks to everyone who contributed code, fixes, testing, and reports for this release, including @boa-z, @ruri1208, @Project516, @yazdipour, @stossy11, and @SAOMDVN.\r \nGreat thanks to everyone who helped translate LiveContainer.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug Team",
+      "localizedDescription": "Turns on JIT for your other apps, on the device itself. Needs iOS 17.4 or later and LocalDevVPN.",
+      "iconURL": "https://github.com/StikDebug/StikDebug/blob/main/assets/StikDebug.png?raw=true",
+      "subtitle": "On-device JIT enabler and device toolbox.",
+      "category": "developer",
+      "tintColor": "#3B86F7",
+      "screenshots": [
+        {
+          "width": 1290,
+          "height": 2796,
+          "imageURL": "https://stikdebug.xyz/assets/source/home.png"
+        },
+        {
+          "width": 1290,
+          "height": 2796,
+          "imageURL": "https://stikdebug.xyz/assets/source/scripts.png"
+        },
+        {
+          "width": 1290,
+          "height": 2796,
+          "imageURL": "https://stikdebug.xyz/assets/source/settings.png"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "StikDebug needs access to devices on your local network so it can connect to the targets you add to the Device Library.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection.",
+          "NSLocationWhenInUseUsageDescription": "StikDebug uses location to stay running in the background and maintain your JIT connection."
+        }
+      },
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16T00:00:00Z",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Samara",
+      "localizedDescription": "Feather is a free on-device iOS application manager/installer built with UIKit for quality.",
+      "iconURL": "https://github.com/khcrysalis/Feather/blob/v1.x/iOS/Resources/Icons/Main/Mac@3x.png?raw=true",
+      "subtitle": "On-device signing application",
+      "category": "utilities",
+      "tintColor": "#848EF9",
+      "screenshots": [
+        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Library.png?raw=true",
+        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Repos.png?raw=true",
+        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Sign.png?raw=true",
+        "https://github.com/khcrysalis/Feather/blob/v1.x/Images/Store.png?raw=true"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "2.10.0",
+          "date": "2026-12-09T05:49:34Z",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "buildVersion": "2.10.0",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "osy",
+      "localizedDescription": "Runs Windows, Linux and other systems in a virtual machine. This version needs JIT.",
+      "iconURL": "https://alt.getutm.app/icon.png",
+      "subtitle": "Virtual machines for iOS.",
+      "category": "utilities",
+      "tintColor": "#1A2CC2",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "The virtual machine may access the local network. UTM may also use the network to communicate with local servers.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+          "NSLocationAlwaysUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+          "NSLocationWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+          "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
+        }
+      },
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T09:03:04Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+          "size": 150730029,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "UTM SE",
+      "bundleIdentifier": "com.utmapp.UTM-SE",
+      "developerName": "osy",
+      "localizedDescription": "Runs Windows, Linux and other systems in a virtual machine. Works without JIT, but slower than UTM.",
+      "iconURL": "https://alt.getutm.app/icon.png",
+      "subtitle": "Virtual machines, no JIT needed.",
+      "category": "utilities",
+      "tintColor": "#1A2CC2",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "The virtual machine may access the local network. UTM may also use the network to communicate with local servers.",
+          "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
+        }
+      },
+      "versions": [
+        {
+          "version": "5.0.9",
+          "date": "2026-11-18T09:03:04Z",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
+          "size": 237418770,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance Emu",
+      "localizedDescription": "An emulator front end for many classic consoles.",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/iTunesArtwork%402x.png",
+      "subtitle": "Multi-system emulator.",
+      "category": "games",
+      "tintColor": "#8A2BE2",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Provenance uses Bluetooth to support game controllers.",
+          "NSCameraUsageDescription": "Used for album artwork.",
+          "NSFileProviderDomainUsageDescription": "Provenance uses file provider for loading ROMs.",
+          "NSLocalNetworkUsageDescription": "RetroArch needs access to Wi-Fi networks for enhanced emulated Wi-Fi network features.",
+          "NSLocationUsageDescription": "Some games may use location data to enhance emulated location gameplay features",
+          "NSLocationWhenInUseUsageDescription": "Some games may use location data to enhance emulated location gameplay features",
+          "NSMicrophoneUsageDescription": "Provenance uses the microphone for systems that support audio input (eg. Famicom, Nintendo DS, 3DS).",
+          "NSMotionUsageDescription": "Provenance uses your device's accelerometer and gyroscope to emulate the portable consoles' built-in accelerometer and gyroscope.",
+          "NSPhotoLibraryAddUsageDescription": "Provenance can set custom artworks from your photos or save screenshots to the Photo Library.",
+          "NSPhotoLibraryUsageDescription": "Provenance can set custom artworks from your photos or save screenshots to the Photo Library."
+        }
+      },
+      "versions": [
+        {
+          "version": "3.3.0",
+          "date": "2026-03-14T00:00:00Z",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "size": 1076407494,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "DolphiniOS (Public Beta)",
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "developerName": "OatmealDome",
+      "localizedDescription": "A port of the Dolphin emulator for GameCube and Wii. Needs JIT to run well.",
+      "iconURL": "https://cdn.oatmealdome.me/dolphinios/AppIcon.appiconset/BetaAppStore.png",
+      "subtitle": "GameCube and Wii games on the go.",
+      "category": "games",
+      "tintColor": "#FFBB3D",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "DolphiniOS uses the local network to find and communicate with AltServer."
+        }
+      },
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "date": "2026-06-16T21:42:57Z",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "size": 17963367,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Flycast",
+      "bundleIdentifier": "com.chachirie.FlycastiOS",
+      "developerName": "Chachirie",
+      "localizedDescription": "Flycast is a Dreamcast, Naomi, Naomi 2 and Atomiswave emulator.",
+      "iconURL": "https://github.com/chachillie/Flycast-iOS/raw/main/shell/linux/flycast.png",
+      "subtitle": "Dreamcast, Naomi and Atomiswave emulator.",
+      "category": "games",
+      "tintColor": "#9B54FD",
+      "screenshots": [
+        "https://github.com/chachillie/Flycast-iOS/raw/main/shell/imgs/screenshot1.png",
+        "https://github.com/chachillie/Flycast-iOS/raw/main/shell/imgs/screenshot2.png",
+        "https://github.com/chachillie/Flycast-iOS/raw/main/shell/imgs/screenshot3.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Flycast uses the local network to find and communicate with AltServer.",
+          "NSMicrophoneUsageDescription": "Flycast requires microphone access to emulate the Dreamcast microphone",
+          "NSPhotoLibraryAddUsageDescription": "Flycast can save screenshots to your Photo library."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2025-01-21T00:00:00Z",
+          "downloadURL": "https://github.com/chachillie/Flycast-iOS/releases/download/v1.0-beta.1/FlycastiOS.ipa",
+          "size": 8290481,
+          "buildVersion": "1.0",
+          "localizedDescription": "iOS 26 JIT release",
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "StikNES",
+      "bundleIdentifier": "com.stik.StikNES",
+      "developerName": "StikNES Team",
+      "localizedDescription": "StikNES is a SwiftUI-based NES emulator designed for iOS devices. It leverages the power of SwiftUI to deliver a clean, modern interface while emulating the classic NES gaming experience using the nes-rust library.",
+      "iconURL": "https://github.com/StikEMU/StikNES-Site/blob/main/Website/logo.png?raw=true",
+      "subtitle": "SwiftUI NES Emulator for iOS",
+      "category": "games",
+      "tintColor": "#293B45",
+      "screenshots": [
+        "https://github.com/StikEMU/StikNES-Site/blob/main/Website/screenshot1.png?raw=true",
+        "https://github.com/StikEMU/StikNES-Site/blob/main/Website/screenshot2.png?raw=true",
+        "https://github.com/StikEMU/StikNES-Site/blob/main/Website/screenshot3.png?raw=true"
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.sustained-execution",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to import images for customization."
+        }
+      },
+      "versions": [
+        {
+          "version": "5.2",
+          "date": "2025-02-23T02:37:29Z",
+          "downloadURL": "https://github.com/StikEMU/StikNES-2.0/releases/download/v2.0.2/StikNES.ipa",
+          "size": 7141231,
+          "buildVersion": "1",
+          "localizedDescription": "StikNES Comes to Sidestore!",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "MAME4iOS",
+      "bundleIdentifier": "com.example.mame4ios",
+      "developerName": "yoshisuga",
+      "localizedDescription": "MAME stands for Multi Arcade Machine Emulator. This app lets you play arcade games from the past 30+ years on your iPhone, iPad, macOS, or AppleTV.\n\nMore than 2000 games are supported, and the currently supported romset version is MAME 0.139u1 (September 2010).\n\nOther nifty features include:\n* 64-bit binary to run on modern and future iOS devices\n* Supports modern device screen sizes, including iPhone X/XR/XS/XS Max and iPad Pro\n* A native iOS/iPadOS/tvOS frontend (by @ToddLa, new in 2020!)\n* A native Metal rendering engine (by @ToddLa, new in 2020!)\n* tvOS support (new in 2019!)\n* An in-app web server to transfer files from your computer (new in 2019!)\n* Transfer ROMs, Artwork, and ROMSETs via AirDrop or iOS File Sharing (new in 2020!)\n* Multiple MFI controllers (up to 4 with dual analog support - @DarrenBranford)\n* Supports using the touch screen as a lightgun\n* Turbo mode toggle for buttons\n* Touch analog for games like Arkanoid\n* Builds in Xcode 11.x/12.x and runs on latest iOS 13/14 versions",
+      "iconURL": "https://i.imgur.com/gZCjhLl.png",
+      "subtitle": "A MAME Arcade emulator for iOS.",
+      "category": "games",
+      "tintColor": "#51BACC",
+      "screenshots": [
+        "https://i.imgur.com/0JkUpEA.png",
+        "https://i.imgur.com/UJXiIUM.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "We need bluetooth for steam controllers"
+        }
+      },
+      "versions": [
+        {
+          "version": "2022.5",
+          "date": "2022-12-12T02:16:35Z",
+          "downloadURL": "https://github.com/yoshisuga/MAME4iOS/releases/download/2022.5/MAME4iOS-2022.5-139.ipa",
+          "size": 52332306,
+          "buildVersion": "2022.5",
+          "localizedDescription": "# 2022.5\n\n* Updated to [MAME 250](https://www.mamedev.org/releases/whatsnew_0250.txt).\r\n* tvOS UX: use a Alert instead of a inline Segmented Control.\r\n* Show upload feedback in Web Server UX.\r\n* Added `Make First Favorite` to game context menu.\r\n",
+          "minOSVersion": "13.4"
+        }
+      ]
+    },
+    {
+      "name": "Mini vMac",
+      "bundleIdentifier": "net.namedfork.minivmac",
+      "developerName": "Gryphel Project & zydeco",
+      "localizedDescription": "Features\n\n• Emulates Mac Plus, Mac II or Mac 128K\n• Full simulated keyboard (including all Mac keys)\n• Full sound output\n• Uses external keyboard if available\n• Regulable emulation speed\n• Easy(ish) to import/export disk images\n\nPlease check out the github README for usage instructions: https://github.com/zydeco/minivmac4ios",
+      "iconURL": "https://i.imgur.com/MGxGvKR.png",
+      "subtitle": "A miniature early Macintosh emulator.",
+      "category": "games",
+      "tintColor": "#DD2B03",
+      "screenshots": [
+        "https://user-images.githubusercontent.com/64176728/211237407-e79d6562-c6c2-4a69-b8ea-4414e6b97be0.png",
+        "https://user-images.githubusercontent.com/64176728/211237433-ca07c970-747e-4fd1-a206-be07384183cb.png",
+        "https://user-images.githubusercontent.com/64176728/211237435-27c3a84c-7213-4a55-b4d9-b7a9362ffb36.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2024-07-09T16:09:01Z",
+          "downloadURL": "https://github.com/zydeco/minivmac4ios/releases/download/v2.6/minivmac4ios-2.6.ipa",
+          "size": 668434,
+          "buildVersion": "15",
+          "minOSVersion": "13.4"
+        }
+      ]
+    },
+    {
+      "name": "Geode",
+      "bundleIdentifier": "com.geode.launcher",
+      "developerName": "Geode SDK Team",
+      "localizedDescription": "Installs and launches Geometry Dash with Geode mods. You need to own the game.",
+      "iconURL": "https://raw.githubusercontent.com/geode-sdk/ios-launcher/main/Icons/Default.png",
+      "subtitle": "Geometry Dash mod loader.",
+      "category": "games",
+      "tintColor": "#272727",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "A mod you are using is requesting this permission.",
+          "NSLocalNetworkUsageDescription": "This permission is needed for accessing the JIT server.",
+          "NSMicrophoneUsageDescription": "A mod you are using is requesting this permission."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.6.1",
+          "date": "2026-11-24T20:14:42Z",
+          "downloadURL": "https://github.com/geode-sdk/ios-launcher/releases/download/v1.6.1/com.geode.launcher_1.6.1.ipa",
+          "size": 13257515
+        }
+      ]
+    },
+    {
+      "name": "VCMI",
+      "bundleIdentifier": "eu.vcmi.vcmiclient",
+      "developerName": "VCMI Team",
+      "localizedDescription": "VCMI is a open source cross-platform HoMM3 engine written from scratch. \n\nYou need data copied from original game to play. \nFollow instructions from https://wiki.vcmi.eu/Installation_on_iOS",
+      "iconURL": "https://github.com/vcmi/vcmi/raw/develop/clientapp/icons/vcmiclient.512x512.png",
+      "subtitle": "Heroes of Might & Magic III engine",
+      "category": "games",
+      "tintColor": "#CD8526",
+      "screenshots": [
+        "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/screenshots/screenshot1.png",
+        "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/screenshots/screenshot2.png",
+        "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/screenshots/screenshot3.png",
+        "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/screenshots/screenshot4.png",
+        "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/screenshots/screenshot5.png",
+        "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/screenshots/screenshot6.png",
+        "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/screenshots/screenshot7.png",
+        "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/screenshots/screenshot8.png",
+        "https://raw.githubusercontent.com/vcmi/vcmi-updates/master/altstore/screenshots/screenshot9.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-30T17:23:37Z",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-iOS.ipa",
+          "size": 33639114,
+          "buildVersion": "2026-12-30-38f786e",
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Skitty",
+      "localizedDescription": "A free and open source manga reading application for iOS and iPadOS.",
+      "iconURL": "https://aidoku.app/images/apple-touch-icon.png",
+      "subtitle": "Free and open source manga reader for iOS and iPadOS",
+      "category": "entertainment",
+      "tintColor": "#FF375F",
+      "screenshots": [
+        {
+          "imageURL": "https://aidoku.app/images/library.png",
+          "width": 450,
+          "height": 908
+        },
+        {
+          "imageURL": "https://aidoku.app/images/source.png",
+          "width": 450,
+          "height": 908
+        },
+        {
+          "imageURL": "https://aidoku.app/images/reader.png",
+          "width": 450,
+          "height": 908
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.developer.user-fonts"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Aidoku needs FaceID permissions for user-defined settings",
+          "NSLocalNetworkUsageDescription": "Aidoku needs permission to connect to local Komga and Kavita servers",
+          "NSPhotoLibraryUsageDescription": "Aidoku needs permission to save pages in your photo library"
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.1",
+          "date": "2026-11-30T00:00:00Z",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "buildVersion": "2",
+          "localizedDescription": "• Aidoku Year in Review 2026: check settings on December 1st!\n• More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\n• Improved source search: search installed sources by URL and alternate names.\n• Fixed webtoon reader incorrectly marking chapters as read.\n• Other small bug fixes and features: see the website (https://aidoku.app/release-notes/) for a more complete list.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "localizedDescription": "iTorrent is an ordinary torrent client for iOS with Files app support.\n\nWhat can this app do:\n\n• Download in the background\n• Sequential download (use VLC to watch films while loading)\n• Add torrent files from Share menu (Safari and other apps)\n• Add magnet links directly from Safari\n• Store files in Files app (iOS 11+)\n• File sharing directly from app\n• Download torrent by link\n• Download torrent by magnet\n• Send notification on torrent downloaded\n• FTP Server (unstable)\n• Select files to download or not\n• Change UI to dark theme\n\nNow supporting these localizations:\n• English\n• Russian\n• Turkish",
+      "iconURL": "https://i.imgur.com/C3KwMP5.png",
+      "subtitle": "Ordinary iOS torrent client app.",
+      "category": "utilities",
+      "tintColor": "#E32B3C",
+      "screenshots": [
+        "https://i.imgur.com/0o7qou3.png",
+        "https://i.imgur.com/sO510zC.png",
+        "https://i.imgur.com/MQPWxYz.png",
+        "https://i.imgur.com/xTAo5uE.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "iTorrent uses the local network to discover playback devices and cast video on your network."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-01T13:25:01Z",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "buildVersion": "1",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "OldOS",
+      "bundleIdentifier": "com.zurac.OldOS",
+      "developerName": "zzanehip",
+      "localizedDescription": "OldOS is a testament to the days of yesteryear, showcasing what iOS once was ten years ago. The ethos of the app is to merge the technologies of today with a pixel-perfect recreation of the user experience of the past. The vast majority of apps in OldOS are fully functional — meaning they seamlessly integrate with the data on your phone to deliver a live, emulator-esque experience. What does this mean? Well, you can play your music in iPod, get directions in Maps, surf the web in Safari, view the current weather in Weather, and much more. By the same token, no shortcuts were taken in fully fleshing out the operating system. You can change your background, adjust settings, search apps, et cetera. There are a few apps still not ready for primetime but don't worry, they're coming soon.\n\nWith OldOS, you no longer need to worry about securing a legacy iPhone to experience nostalgia — it's available on your daily driver.\n\nPart of the goal with OldOS is to enable anyone to understand how iOS works and demonstrate just how powerful SwiftUI truly is. For that reason, the entire app is open-sourced — enabling developers to learn about, modify, and add to the app. I thought building this over my last six or so months in high school and sharing it with the world would be a fun and productive endeavor.\n\nSpecial Features:\n* 🧑‍💻 Built almost entirely using SwiftUI.\n* 🎨 Designed to be as close to pixel-perfect as possible.\n* 📱 Fully functional, perhaps even usable as a second OS.\n* ❤️ A testament to the work of Apple employees of both the past and the present.\n* 🗺️ Fully open source for all to learn, modify, and build on.",
+      "iconURL": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/master/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "subtitle": "OldOS is a testament to the days of iOS 4.",
+      "category": "entertainment",
+      "tintColor": "#181818",
+      "screenshots": [
+        "https://github.com/zzanehip/The-OldOS-Project/raw/master/Images/Market_1.jpg",
+        "https://github.com/zzanehip/The-OldOS-Project/raw/master/Images/Market_2.jpg",
+        "https://github.com/zzanehip/The-OldOS-Project/raw/master/Images/Market_3.jpg",
+        "https://github.com/zzanehip/The-OldOS-Project/raw/master/Images/Market_4.jpg",
+        "https://github.com/zzanehip/The-OldOS-Project/raw/master/Images/Market_5.jpg"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "To view, play, and experience your music in OldOS, please enable access to your music library. ",
+          "NSCameraUsageDescription": "To take photos in OldOS, please enable access to your camera.",
+          "NSContactsUsageDescription": "To view and manage your contacts in OldOS, please enable access to your contacts list.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "To enable maps to work properly, and see your current wifi network in Settings, please enable access to your location. Then close and re-open the Maps app.",
+          "NSLocationAlwaysUsageDescription": "To enable maps to work properly, and see your current wifi network in Settings, please enable access to your location. Then close and re-open the Maps app.",
+          "NSLocationWhenInUseUsageDescription": "To enable maps to work properly, and see your current wifi network in Settings, please enable access to your location. Then close and re-open the Maps app.",
+          "NSMicrophoneUsageDescription": "To record your audio while filming a video in OldOS, please in enable microphone access.",
+          "NSPhotoLibraryAddUsageDescription": "To view, manage, and add photos to your photo library in OldOS, please enable access. Then close and re-open the Photos app.",
+          "NSPhotoLibraryUsageDescription": "To view, manage, and add photos to your photo library in OldOS, please enable access. Then close and re-open the Photos app."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2021-11-23T19:01:37Z",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/1.0_18/OldOS.ipa",
+          "size": 88173533,
+          "buildVersion": "18",
+          "localizedDescription": "# IPA V1.0 Build 18\n\n1.0 (18):\r\n- Mail is here! This is a full-blown email client, no ifs, ands, or buts\r\n- View mailboxes, read emails, move emails, manage inbox, and send emails\r\n- Fixes to YouTube backend\r\n- Other bug fixes",
+          "minOSVersion": "14.1"
+        }
+      ]
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "developerName": "willfaust",
+      "localizedDescription": "Runs Windows PC games on your iPhone or iPad using FEX, Wine and DXMT. Experimental, needs iOS 18 or later. Bring your own games.",
+      "iconURL": "https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "subtitle": "Windows PC games on iPhone.",
+      "category": "games",
+      "tintColor": "#4455AA",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down.",
+          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network.",
+          "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.31",
+          "date": "2026-12-29T06:30:48Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "size": 447796869,
+          "buildVersion": "331",
+          "localizedDescription": "Automatically tracked IPA from willfaust/Madeira, upstream release v0.3.31 (embedded app version 0.3.31). Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Husk",
+      "bundleIdentifier": "com.husk.app",
+      "developerName": "Leviidev",
+      "localizedDescription": "Runs Android apps and games on your iPhone. Experimental, needs iOS 15.5 or later.",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Husk/main/src/app/Husk/Assets.xcassets/AppIcon.appiconset/Icon-Default.png",
+      "subtitle": "Android on iPhone.",
+      "category": "utilities",
+      "tintColor": "#3DAA6D",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Husk uses Face ID to show the apps you have hidden.",
+          "NSLocalNetworkUsageDescription": "Husk uses the local network to pair with this iPhone for JIT, without a computer."
+        }
+      },
+      "versions": [
+        {
+          "version": "3.5.1",
+          "date": "2026-12-27T22:20:24Z",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+          "size": 316418382,
+          "buildVersion": "151",
+          "localizedDescription": "Automatically tracked IPA from Leviidev/Husk, upstream release 3.5.1 (embedded app version 3.5.1). Requires iOS 15.5 or later.",
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "localizedDescription": "An experimental way to run macOS on iPhone and iPad. Needs iOS 17 or later and a lot of free storage.",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/main/docs/icon.png",
+      "subtitle": "macOS on iPhone and iPad.",
+      "category": "utilities",
+      "tintColor": "#8E8E93",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Henge can use the volume buttons as the trackpad's mouse buttons. Receiving those presses needs the camera active; no video is recorded, saved or shown.",
+          "NSLocalNetworkUsageDescription": "Henge uses the local network to pair with this iPhone for JIT, without a computer."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-10T23:53:38Z",
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+          "size": 9036911,
+          "buildVersion": "101",
+          "localizedDescription": "Henge upstream release 0.3; embedded app version 0.3.0. Requires iOS 17.0 or later.",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "ish-app",
+      "localizedDescription": "An Alpine Linux shell on iOS. This follows the newest build, which may be less stable than the App Store version.",
+      "iconURL": "https://raw.githubusercontent.com/ish-app/ish/master/app/Icons/icon.png",
+      "subtitle": "A Linux shell.",
+      "category": "developer",
+      "tintColor": "#222222",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "This is required for connecting to localhost and using the ping command.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+          "NSLocationAlwaysUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+          "NSLocationWhenInUseUsageDescription": "Programs running in iSH will be allowed to see your location."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.3.3",
+          "date": "2026-08-22T06:20:16Z",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
+          "size": 4602446,
+          "buildVersion": "813",
+          "localizedDescription": "iSH upstream release builds/813; embedded app version 1.3.3. Requires iOS 11.0 or later.",
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
+      "name": "Code App",
+      "bundleIdentifier": "thebaselab.VS-Code",
+      "developerName": "thebaselab",
+      "localizedDescription": "A code editor with Git, a terminal and language runtimes built in.",
+      "iconURL": "https://github.com/thebaselab.png",
+      "subtitle": "Desktop-style code editor.",
+      "category": "developer",
+      "tintColor": "#007ACC",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Authentication with Face ID",
+          "NSPhotoLibraryAddUsageDescription": "Access to Photo Library is required to save images."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.12.4",
+          "date": "2026-11-23T10:08:11Z",
+          "downloadURL": "https://github.com/thebaselab/codeapp/releases/download/1.12.4/Code.ipa",
+          "size": 386723038,
+          "buildVersion": "336",
+          "localizedDescription": "Code App upstream release 1.12.4; embedded app version 1.12.4. Requires iOS 16.0 or later.",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Reynard Browser",
+      "bundleIdentifier": "com.minh-ton.Reynard",
+      "developerName": "minh-ton",
+      "localizedDescription": "A web browser that uses Gecko, Firefox's engine, and supports Firefox add-ons. Beta, works on iOS 13 and later.",
+      "iconURL": "https://raw.githubusercontent.com/minh-ton/reynard-browser/main/browser/Reynard/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "subtitle": "A browser on Firefox's engine.",
+      "category": "utilities",
+      "tintColor": "#E8672C",
+      "screenshots": [
+        "https://github.com/user-attachments/assets/62568ad7-c84c-4623-a560-f679c2a47755",
+        "https://github.com/user-attachments/assets/4c43cda8-5451-4876-9556-2529a36e0e62",
+        "https://github.com/user-attachments/assets/d213427d-c207-4129-82b4-a19b091072e0",
+        "https://github.com/user-attachments/assets/f0e7b590-63be-44cf-87c2-c790c59bd915",
+        "https://github.com/user-attachments/assets/6015bbc0-727c-4fca-9756-3ec3d256f162"
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Bluetooth access lets websites in this browser connect to nearby Bluetooth devices.",
+          "NSCameraUsageDescription": "Camera access lets websites in this browser scan QR codes, capture photos, and start video calls.",
+          "NSLocationWhenInUseUsageDescription": "Location access lets websites in this browser provide location-based content such as maps, directions, and nearby places.",
+          "NSMicrophoneUsageDescription": "Microphone access lets websites in this browser capture your voice for calls and audio recordings.",
+          "NSPhotoLibraryAddUsageDescription": "Photo library access lets this browser save images and other media you download from websites to Photos.",
+          "NSPhotoLibraryUsageDescription": "Photo library access lets this browser upload photos and videos from your library and save images and other media you download from websites to Photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.26.1",
+          "date": "2026-12-23T18:35:48Z",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.1/Reynard.ipa",
+          "size": 111415080,
+          "buildVersion": "53bdb20",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.26.0...0.26.1\r\n\r\nThis is a minor release that fixes issues found in 0.26.0. For the complete list of changes, see the [0.26.0 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where tabs would freeze or show blank content after closing another tab from the tab overview.\r\n- Fixed an issue where some fixed or sticky elements would lag behind the toolbar animation.",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "OpenParsec",
+      "bundleIdentifier": "com.aigch.OpenParsec",
+      "developerName": "NearFrame",
+      "localizedDescription": "An open-source Parsec client for playing and using your PC from your iPhone or iPad. Not affiliated with Parsec.",
+      "iconURL": "https://raw.githubusercontent.com/NearFrame/OpenParsec/main/OpenParsec/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "subtitle": "Stream your PC.",
+      "category": "utilities",
+      "tintColor": "#6C5CE7",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "OpenParsec connects directly to your computers on Wi-Fi to stream their desktop, audio, and controls."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-26T23:16:24Z",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
+          "size": 2015703,
+          "buildVersion": "347",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "LBox",
+      "bundleIdentifier": "Lolendor.LBox",
+      "developerName": "Lolendor",
+      "localizedDescription": "Browses sources, downloads apps and puts them straight into LiveContainer. Needs iOS 17.6 or later.",
+      "iconURL": "https://raw.githubusercontent.com/Lolendor/LBox/main/screenshots/lbox_icon.jpg",
+      "subtitle": "Source manager for LiveContainer.",
+      "category": "utilities",
+      "tintColor": "#5856D6",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2025-12-08T02:44:20Z",
+          "downloadURL": "https://github.com/Lolendor/LBox/releases/download/v1.2/LBox.ipa",
+          "size": 614768,
+          "buildVersion": "1",
+          "localizedDescription": "LBox upstream release v1.2; embedded app version 1.2. Requires iOS 17.6 or later.",
+          "minOSVersion": "17.6"
+        }
+      ]
+    },
+    {
+      "name": "Yattee 2 (Beta)",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "Yattee",
+      "localizedDescription": "A privacy-focused video player that connects to your own server or to Invidious and Piped. Beta, needs iOS 18 or later.",
+      "iconURL": "https://raw.githubusercontent.com/yattee/yattee/main/Yattee/Assets.xcassets/AppIconPreview.imageset/AppIconPreview@3x.png",
+      "subtitle": "Private video player.",
+      "category": "entertainment",
+      "tintColor": "#FF375F",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Yattee uses local network to discover and control playback on other Yattee devices."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-10-31T19:49:13Z",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/2.0.0-beta.278/Yattee-2.0.0-iOS.ipa",
+          "size": 39795855,
+          "buildVersion": "278",
+          "localizedDescription": "Yattee upstream release 2.0.0-beta.278; embedded app version 2.0.0-beta.278. Requires iOS 18.0 or later.",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Paperback",
+      "bundleIdentifier": "dev.faizandurrani.moe.paperback.app",
+      "developerName": "Paperback",
+      "localizedDescription": "A comic and manga reader that works with Komga and third-party extensions.",
+      "iconURL": "https://github.com/Paperback-iOS.png",
+      "subtitle": "Ad-free comic and manga reader.",
+      "category": "entertainment",
+      "tintColor": "#FF9F0A",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Face ID is required to unlock Library",
+          "NSPhotoLibraryAddUsageDescription": "Paperback saves images you choose to Photos",
+          "NSPhotoLibraryUsageDescription": "Photo Library access is required to save images to Photos"
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9",
+          "date": "2026-12-29T19:40:57Z",
+          "downloadURL": "https://github.com/Paperback-iOS/app/releases/download/v0.9-r223/Paperback.ipa",
+          "size": 21596658,
+          "buildVersion": "223",
+          "localizedDescription": "Paperback upstream release v0.9-r223; embedded app version 0.9. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "Henrik Rydgard",
+      "localizedDescription": "The well-known PSP emulator. Bring your own games.",
+      "iconURL": "https://raw.githubusercontent.com/hrydgard/ppsspp/master/ios/assets.xcassets/AppIcon.appiconset/icon_backfill_1024.png",
+      "subtitle": "PSP emulator.",
+      "category": "games",
+      "tintColor": "#1ABC9C",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Your camera may be used to emulate Go!Cam, a camera accessory",
+          "NSLocalNetworkUsageDescription": "Your local network needs to be accessed by PPSSPP for network multiplayer support.",
+          "NSLocationWhenInUseUsageDescription": "Your location may be used to emulate Go!Explore, a GPS accessory",
+          "NSMicrophoneUsageDescription": "Your microphone may be used to emulate Go!Cam/Talkman, a microphone accessory",
+          "NSPhotoLibraryUsageDescription": "Access to your photos is needed to allow setting a background image."
+        }
+      },
+      "versions": [
+        {
+          "version": "20000.2.0",
+          "date": "2026-12-22T18:26:10Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "size": 20556282,
+          "buildVersion": "20000.2.0",
+          "localizedDescription": "PPSSPP upstream release v2.0.2; embedded app version 20000.2.0. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Manic EMU",
+      "bundleIdentifier": "com.aoshuang.manicemu",
+      "developerName": "Manic EMU",
+      "localizedDescription": "An emulator for many retro consoles in one app. This is the sideload build with JIT support.",
+      "iconURL": "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/ManicEmu/ManicEmu/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "subtitle": "All-in-one retro emulator.",
+      "category": "games",
+      "tintColor": "#E0393E",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/images_manicemu_ver5_a01.jpg",
+        "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/images_manicemu_ver5_a02.jpg",
+        "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/main/images_manicemu_ver5_a03.jpg"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
+          "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
+          "NSLocalNetworkUsageDescription": "Manic EMU uses your local network to connect your iPhone, iPad and Apple TV, reach network shares, and find other players for online games.",
+          "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
+          "NSMotionUsageDescription": "Manic EMU uses your steps to earn Pokéwalker Watts and 3DS Play Coins.",
+          "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
+          "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
+        }
+      },
+      "versions": [
+        {
+          "version": "2.1.1",
+          "date": "2027-01-01T00:00:00Z",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "size": 354438899,
+          "buildVersion": "5",
+          "localizedDescription": "New MeloCafe core: Wii U on iPhone, iPad, Apple TV\r\n- WUA, WUD, WUX, WUHB, RPX\r\n- Faster interpreter: instruction fusion, caching, multithreading\r\n- Auto mode uses 3 threads for Disney Infinity 3.0, LEGO Dimensions, and Skylanders Giants\r\n- New Wii U skins: dual screen in portrait, single in landscape; swap screens and resize the GamePad\r\n- GamePad touch, motion, external controllers, local multiplayer for up to 8\r\n- JIT, multicore emulation, async shaders, dynamic memory\r\n- Community patches match each game to cut crashes, glitches, instability\r\n- Per-game settings: resolution, filters, language, dual-screen volume, overlay\r\n- Import key files and save guidance\r\n- Apple TV layouts; pointer…",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "ARMSX3 (Preview)",
+      "bundleIdentifier": "com.armsx3.ARMSX3",
+      "developerName": "ARMSX2",
+      "localizedDescription": "An early PS3 emulator based on RPCS3. Needs iOS 17.4 or later, JIT, a recent chip, and your own system software and games.",
+      "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX3/ios-0.0.5/ios/app/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "subtitle": "PS3 emulator, early preview.",
+      "category": "games",
+      "tintColor": "#2F6FDE",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "ARMSX3 lets games that use the PlayStation Eye see you, only while such a game is running.",
+          "NSLocalNetworkUsageDescription": "Games use your local network to reach a player on the same Wi-Fi.",
+          "NSMicrophoneUsageDescription": "ARMSX3 lets games that use a microphone hear you, only while such a game is running.",
+          "NSMotionUsageDescription": "ARMSX3 uses motion so tilt controls work in games that support them.",
+          "NSPhotoLibraryAddUsageDescription": "ARMSX3 saves the screenshots you choose to your photo library."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.0.5",
+          "date": "2026-12-01T00:00:00Z",
+          "downloadURL": "https://github.com/ARMSX2/ARMSX3/releases/download/ios-0.0.5/ARMSX3-0.0.5.ipa",
+          "size": 49793978,
+          "buildVersion": "13",
+          "localizedDescription": "🧪 预发布 ios-0.0.5（2026-12-01）\n\nFirst boot and memory\r\n\r\nGames with more than one executable boot sooner. The first boot used to compile every executable on the disc, such as a multiplayer or Zombies build, before the game showed anything. Now the boot compiles only the executable being started, along with the game's libraries as before, and each of the others compiles the first time the game starts it. With two compile threads on a Mac, Call of Duty: Black Ops reached its first frame in 125 s instead of 335 s, Black Ops II in 147 s instead of 273 s and Ghosts in 98 s instead of 186 s.\r\n\r\nThe first multiplayer start takes longer. The time those executables took moves to the first time you start them. On a fresh cache, star…",
+          "minOSVersion": "17.4"
+        }
+      ]
+    },
+    {
+      "name": "Pocket8",
+      "bundleIdentifier": "com.jevon.pocket8",
+      "developerName": "Jevon Lipsey",
+      "localizedDescription": "Plays PICO-8 cartridges with touch controls and save states.",
+      "iconURL": "https://raw.githubusercontent.com/jevonlipsey/pico-ios/main/ios/App/App/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "subtitle": "PICO-8 cartridge player.",
+      "category": "games",
+      "tintColor": "#FF77A8",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "To play together with other devices nearby."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-26T21:03:00Z",
+          "downloadURL": "https://github.com/jevonlipsey/pico-ios/releases/download/v2.1.0/pocket8.ipa",
+          "size": 5043400,
+          "buildVersion": "18",
+          "localizedDescription": "Pocket8 upstream release v2.1.0; embedded app version 2.1.0. Requires iOS 15.0 or later.",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "DevilutionX",
+      "bundleIdentifier": "com.diasurgical.devilutionx",
+      "developerName": "diasurgical",
+      "localizedDescription": "A modern engine for the original Diablo and Hellfire. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/diasurgical/devilutionX/master/Packaging/resources/icon.png",
+      "subtitle": "Diablo on iPhone.",
+      "category": "games",
+      "tintColor": "#A32020",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.5.6",
+          "date": "2026-12-29T22:16:04Z",
+          "downloadURL": "https://github.com/diasurgical/devilutionX/releases/download/1.5.6/devilutionx-ios.ipa",
+          "size": 8507624,
+          "buildVersion": "1.5.6"
+        }
+      ]
+    },
+    {
+      "name": "Fallout CE",
+      "bundleIdentifier": "com.alexbatalov.fallout-ce",
+      "developerName": "alexbatalov",
+      "localizedDescription": "An open-source engine for the original Fallout. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/alexbatalov/fallout1-ce/main/os/ios/AppIcon.xcassets/AppIcon.appiconset/AppIcon.png",
+      "subtitle": "Fallout on iPhone.",
+      "category": "games",
+      "tintColor": "#6B8E23",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2024-03-03T19:15:05Z",
+          "downloadURL": "https://github.com/alexbatalov/fallout1-ce/releases/download/v1.1.0/fallout-ce-ios.ipa",
+          "size": 7352921,
+          "buildVersion": "1.0.0",
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
+      "name": "Fallout 2 CE",
+      "bundleIdentifier": "com.alexbatalov.fallout2-ce",
+      "developerName": "alexbatalov",
+      "localizedDescription": "An open-source engine for Fallout 2. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/alexbatalov/fallout2-ce/main/os/ios/AppIcon.xcassets/AppIcon.appiconset/AppIcon.png",
+      "subtitle": "Fallout 2 on iPhone.",
+      "category": "games",
+      "tintColor": "#6B8E23",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2024-04-21T10:28:52Z",
+          "downloadURL": "https://github.com/alexbatalov/fallout2-ce/releases/download/v1.3.0/fallout2-ce-ios.ipa",
+          "size": 6668563,
+          "buildVersion": "1.3.0",
+          "minOSVersion": "11.0"
+        }
+      ]
+    },
+    {
+      "name": "iDOS",
+      "bundleIdentifier": "com.litchie.idosgames",
+      "developerName": "litchie",
+      "localizedDescription": "Play classic DOS games on your iPhone and iPad!\n\niDOS turns your device right into a powerful DOS gaming PC, with modern game control to make your old favorites as playable as possible.\n\nYou can also use iDOS for non-gaming purposes, such as word processing, casual programming. Apps in the DOS days are often simpler and surprisingly productive.\n\nKEYBOARD\n\niDOS provides a PC compatible on-screen keyboard with carefully designed layouts for different devices and orientations. The keyboard has a sliding control in landscape mode so that you can keep it from covering critical part of the screen.\n\nBluetooth keyboard is partially supported. We support ESC, function keys, and ordinary CTRL and ALT key bindings. Unfortunately the arrow keys can't be used for game control. You should use a bluetooth game controller instead.\n\nGAMEPAD\n\niDOS provides a virtual gamepad with key bindings that are fairly common in DOS games. You can customize the bindings. The DPAD works in 8-axis way. It can also be toggled into a joystick.\n\nExternal bluetooth game controllers are supported. Make sure your game controller is connected (System Settings->Bluetooth). To customize button bindings, go to iDOS in landscape mode, tap on bluetooth icon on the auto-hiding top bar.\n\nMOUSE\n\n* The screen area serves as a trackpad for moving mouse pointer.\n* Tap on the screen for left click. If direct touch is enabled, the mouse pointer will move to where you tap.\n* Hold one finger on the screen, and tap with another finger for right click.\n* On-screen mouse buttons are also provided for your convenience.\n* Bluetooth mice are only partially supported.\n\nSUPPORT\n\n- Visit https://litchie.com/dospad for more information.\n- Send email to idos@litchie.com\n- Follow the developer on Twitter: https://twitter.com/litchiedev\n- iDOS is open source, report issues on https://github.com/litchie/dospad",
+      "iconURL": "https://i.imgur.com/Yah6zFk.png",
+      "subtitle": "Play DOS games on iOS.",
+      "category": "games",
+      "tintColor": "#042EEF",
+      "screenshots": [
+        "https://i.imgur.com/hRMA2Zr.png",
+        "https://i.imgur.com/gvhvQpo.png",
+        "https://i.imgur.com/NHOE1ba.png",
+        "https://i.imgur.com/eBEqmnt.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "2.1",
+          "date": "2020-10-20T00:00:00Z",
+          "downloadURL": "https://github.com/litchie/dospad/releases/download/2.1/iDOS.ipa",
+          "size": 5704322,
+          "buildVersion": "20201019.2116",
+          "localizedDescription": "- Support Mfi game controllers\n- Support external bluetooth keyboard (Text input only).\nYou can use Command-1, Command-2 .. for function keys.",
+          "minOSVersion": "9.0"
+        }
+      ]
+    },
+    {
+      "name": "Firebird Emu",
+      "bundleIdentifier": "com.adriweb.firebird-emu",
+      "developerName": "nspire-emus",
+      "localizedDescription": "Third-party multi-platform emulator of the ARM-based TI-Nspire calculators.",
+      "iconURL": "https://i.imgur.com/U2HvZFZ.png",
+      "subtitle": "ARM-based TI-Nspire calculator.",
+      "category": "utilities",
+      "tintColor": "#010F00",
+      "screenshots": [
+        "https://user-images.githubusercontent.com/64176728/211237020-f12974b6-5836-4bf1-a927-002f9e48a00f.png",
+        "https://user-images.githubusercontent.com/64176728/211237030-6c613bae-3a5e-4826-9fd6-20dfa628bd4a.png",
+        "https://user-images.githubusercontent.com/64176728/211237032-e8a72501-9c94-4d5f-b50c-ea65ef84c361.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.5",
+          "date": "2023-01-07T16:36:46Z",
+          "downloadURL": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-iOS.ipa",
+          "size": 9953289,
+          "buildVersion": "1.5",
+          "localizedDescription": "# New year, new version: Firebird 1.6\n\n**New features:**\r\n* New dialog for creating Flash images, which is also available in the Mobile UI! (#262) \r\n* Running as 64bit application on Windows is supported now (#234)\r\n* Polish translation is available now (#207)\r\n* CX II (/-T/CAS) calculators can now be emulated (#165)! However, with the current dumping programs you will not get a complete bootrom and booting the OS will fail.\r\n\r\n**Improvements:**\r\n* Multiple files can be sent in the Mobile UI and by dropping them into the main window on desktop (#279)\r\n Reimplemented emulation speed control: Now it's more accurate, especially on Windows\r\n* GitHub actions now performs automated builds for Android (armeabi-v7a and arm64-v8a in one APK), macOS and Windows (32bit and 64bit) on releases and pull requests (#283, #284, #285)\r\n* The \"installer\" for OS 4.5.3.14 (and later?) works now. It requires [fastboot RAM](https://hackspire.org/index.php?title=Memory-mapped_I/O_ports_on_CX#90030000_-_Fastboot_RAM) to persist state across reboots, which is now implemented.\r\n* More accurate emulation of the On button: It's now possible to enter Press-To-Test mode (#271)\r\n* Faster saving and loading of snapshots (#231)\r\n* More reliable USB file transfers\r\n* The debugger console now includes entered commands in the log\r\n* Support for PIE (position-independent executables) on x86_64. Previously, care needed to be taken that PIE was disabled, otherwise it would crash on start. (#211)\r\n* Building the JIT is disabled automatically if the platform does not support it (#197)\r\n* Firebird builds on FreeBSD now (#228, #248)\r\n\r\n**Bugfixes:**\r\n* File access on Android got fixed (#202 and its various duplicates)\r\n* Fix placement of keypad buttons in the touchpad area (#41)\r\n* Various fixes for the Mobile UI layout (#201)\r\n* The kit configuration page in the Mobile UI no longer causes the keyboard to pop up by default (#257)\r\n* Connecting with GDB on windows works now (#259, #260)\r\n* Some shades of grey were not displayed properly when emulating pre-CX models (#270)\r\n* Fix crash on AArch64/arm64 when executing certain instructions\r\n* The keypad reacts to touch events in the desktop version as well now (#292, #293)\r\n* Some places were no longer translated correctly after the introduction of language switching in 1.5\r\n* Keys could get stuck on focus changes. Now they're all released when the keypad loses focus (#287)\r\n* The Ctrl key now changes color when pressed\r\n* Emulation speed no longer remains unlimited after a failed file transfer\r\n\r\n_Repo for Arch, Debian, Fedora, Ubuntu and openSUSE: [via OBS](https://software.opensuse.org/download.html?project=home%3AVogtinator%3Afirebird-emu&package=firebird-emu&locale=en)._\r\n\r\nThere is work in progress to implement and improve support for running in the browser on Qt for WebAssembly (#294). A preview is available on https://nspire-emus.github.io/firebird/wasm/\n\nNOTE: BundleIdentifier changed in this version and automatic updates have been disabled until manual install occurs.",
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "ActiveGS iOS",
+      "bundleIdentifier": "com.yoshisuga.activeGS",
+      "developerName": "yoshisuga & Olivier Goguel",
+      "localizedDescription": "An emulator for all things Apple.",
+      "iconURL": "https://i.imgur.com/7LuLkoR.png",
+      "subtitle": "An emulator for Apple II/2GS.",
+      "category": "games",
+      "tintColor": "#21486B",
+      "screenshots": [
+        "https://i.imgur.com/8xekjhv.png",
+        "https://i.imgur.com/JFd6LiM.png",
+        "https://i.imgur.com/4ZE0DbB.png"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "2021.9",
+          "date": "2021-09-23T09:28:59Z",
+          "downloadURL": "https://github.com/yoshisuga/activegs-ios/releases/download/2021.9/ActiveGS.ipa",
+          "size": 16593403,
+          "buildVersion": "1",
+          "localizedDescription": "# 2021.9\n\nThis is a fork of Olivier Goguel's ActiveGS emulator for iOS.\r\n\r\nI've been tinkering it over the years and added some experimental features such as:\r\n\r\n- Support for iOS 15\r\n- Remap keyboard to supported wireless controller buttons (mFi/PS4/PS5/XBox One)\r\n- Custom split keyboard usable in landscape mode (written in Swift)\r\n\r\n![Simulator Screen Shot - iPhone 13 Pro Max - 2021-09-22 at 22 43 15](https://user-images.githubusercontent.com/564774/134484167-3c17c2a7-1d6a-467c-ac82-d7bfae7f281b.png)\r\n\r\n- A memory debugger/rudimentary memory-editing cheat engine (also written in Swift). Accessible via the \"D\" button in the right pane custom keyboard. Browse the memory map and change memory values. Not sure how the bank switching works and how it's mapped to memory but you get some representation of memory. \r\n![Simulator Screen Shot - iPhone 13 Pro Max - 2021-09-22 at 23 25 55](https://user-images.githubusercontent.com/564774/134484125-b984318a-b089-4484-b306-b976521963c3.png)\r\n\r\n\r\n",
+          "minOSVersion": "13.0"
+        }
+      ]
+    },
+    {
+      "name": "Quake",
+      "bundleIdentifier": "com.rebelancap.vkquake",
+      "developerName": "rebelancap",
+      "localizedDescription": "The full Quake campaign, mission packs, QuakeC mods, and — on Apple Vision Pro — a stereoscopic 3D mode. Built on vkQuake. Ships with no game content; you supply your own Quake files.",
+      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/vkquake.png",
+      "subtitle": "Quake for iPhone & Vision Pro",
+      "category": "games",
+      "tintColor": "#8A1A1A",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "vkQuake uses the local network to find and join multiplayer games on your LAN."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.3.0",
+          "date": "2026-12-15T17:36:46Z",
+          "downloadURL": "https://github.com/rebelancap/vkQuake-ios/releases/download/v1.3.0/vkQuake-1.3.0-iOS.ipa",
+          "size": 5374378,
+          "buildVersion": "62",
+          "localizedDescription": "**vkQuake 1.3.0: upstream vkQuake 1.38.0, with a built-in mod browser.**\n\n## What's new\n\n- **Mod browser.** The Mods menu now lists mods from the KEX (re-release) and Q1Tools catalogs. Tap one to see its details, install it and play it. It also shows updates for mods installed this way, and updating keeps your configs and saves. Your installed mods are listed first. (Community catalog and download flow from Ironwail, via upstream.)\n- **Autosave options.** Choose an interval from 10 seconds to 10 minutes, or turn autosave off, and hide the saving indicator if you like: Options → Game.\n- **Projectile lights.** With the re-release data, Ogre grenades and Hell Knight projectiles cast a flickering orange light.\n- **In-game menu settings are kept.** Options changed in the game's own menus were lost if you swiped the app away. They are now saved whenever you leave the app.\n- **Joining a server can't freeze on a slow DNS lookup** any more.\n\n## Fixed upstream (vkQuake 1.38.0)\n\n- Crash when joining servers that load extra models after the map has loaded\n- Crash on maps that assign particle effects to several textures\n- Walls disappearing on some maps, including Sewer Jam 3\n- MD5 enemies lit from the wrong direction\n- Missing rain and a wrong weapon animation after loading a save\n- Console aliases from one mod carrying over into the next\n\nFull upstream list: [vkQuake 1.38.0](https://github.com/Novum/vkQuake/releases/tag/1.38.0). Its faster level drawing (`r_indirect 2`) needs hardware limits we did not find on Apple graphics, so it is not expected to change anything here.\n\n### Install via SideStore source (recommended — auto-updates)\nAdd one URL to [SideStore](https://sidestore.io) / [AltStore](https://altstore.io) and vkQuake installs *and updates itself* when new versions ship:\n- **iPhone / iPad:** `https://raw.githubusercontent.com/rebelancap/quake-ports/main/apps-ios.json` (Quake ports) or `https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json` (All ports)\n- **Apple Vision Pro:** `https://raw.githubusercontent.com/rebelancap/quake-ports/main/apps-visionos.json` (Quake ports) or `https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json` (All ports)\n\nOn **Apple Vision Pro**, first install SideStore onto the headset with [iloader](https://github.com/rebelancap/iloader/releases#release-visionos), then add the source in SideStore.\n\n### Or download and sideload manually\n- **`vkQuake-1.3.0-iOS.ipa`** — iPhone / iPad (iOS 16+)\n- **`vkQuake-1.3.0-visionOS.ipa`** — Apple Vision Pro (visionOS 2+)",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Quake II (q2repro)",
+      "bundleIdentifier": "com.rebelancap.q2repro",
+      "developerName": "rebelancap",
+      "localizedDescription": "Quake II, including the re-release content, with an Apple Vision Pro 3D mode. Built on q2repro. Bring your own Quake II game data.",
+      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/q2repro.png",
+      "subtitle": "Quake II for iPhone & Vision Pro",
+      "category": "games",
+      "tintColor": "#7A3010",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-09-07T18:09:42Z",
+          "downloadURL": "https://github.com/rebelancap/q2repro-ios/releases/download/v1.1.0/q2repro-1.1.0-iOS.ipa",
+          "size": 8227336,
+          "buildVersion": "202609071802",
+          "localizedDescription": "## visionOS VR (immersive 3D)\n\n- Hand tracking, aim reticle and wheel cursor for the immersive mode\n- Per-eye lighting fixes: the \"wall dark in one eye\" bug (partial UBO update on the Metal backend) and stale dynamic-light bits\n- Layer-rate pacing and a GPU frame timer; Render Quality defaults to 1.5\n- VR settings sheet: HUD Size / Height / Spread (defaults 1.20 / -0.20 / 1.4), Menu Panel Size, FPS counter\n- Boot config and HUD scale overlay; ffmpeg zero-size packet fix for cinematics\n\n## Build\n\n- Clean-clone bootstrap fixes: libcurl script on stock bash 3.2, q2proto submodule now initialised\n- Public builds compile out the dev remote console and fault-injection commands\n\nIPAs: `q2repro-1.1.0-iOS.ipa`, `q2repro-1.1.0-visionOS.ipa` (dev-signed; install via SideStore/AltStore or your own signing).",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Quake III Arena",
+      "bundleIdentifier": "com.rebelancap.quake3e",
+      "developerName": "rebelancap",
+      "localizedDescription": "Quake III Arena with bots and multiplayer, plus an Apple Vision Pro 3D mode. Built on quake3e. Bring your own Quake III game data.",
+      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/quake3e.png",
+      "subtitle": "Quake III Arena for iPhone & Vision Pro",
+      "category": "games",
+      "tintColor": "#4A4A4A",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Quake3e uses the local network to find and join multiplayer games on your LAN."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.1.3",
+          "date": "2026-11-10T17:56:55Z",
+          "downloadURL": "https://github.com/rebelancap/quake3e-ios/releases/download/v1.1.3/Quake3e-1.1.3-iOS.ipa",
+          "size": 4223501,
+          "buildVersion": "1",
+          "localizedDescription": "iPad hardware mouse and keyboard, and a fix for quitting from the main menu\n([#3](https://github.com/rebelancap/quake3e-ios/issues/3),\n[#4](https://github.com/rebelancap/quake3e-ios/issues/4),\n[#5](https://github.com/rebelancap/quake3e-ios/issues/5),\n[#6](https://github.com/rebelancap/quake3e-ios/issues/6)).\nInstalls over 1.1.2; you keep your settings and game data.\n\n## What's new in 1.1.3\n\n- **Hardware mouse support (iPad).** A Bluetooth or USB mouse now drives the game\n  directly: the pointer locks while you play (run the app full screen — no Stage\n  Manager window, Split View or Slide Over), mouse look no longer stops at the\n  screen edge, and left, right, middle and the two side buttons are `MOUSE1`–`MOUSE5`.\n  The wheel is `MWHEELUP` / `MWHEELDOWN`. All of them bind in Setup > Controls.\n  In menus the pointer stays visible and the game cursor follows it.\n- **Hardware keyboard typing.** Keys now type into the Player Settings name field,\n  the console and every other text field, with key repeat when you hold a key.\n- **Mouse + keyboard = desktop setup.** With both connected the on-screen touch\n  controls are hidden while playing (a mouse alone keeps them).\n- **Fixed: \"PROGRAM TRIED TO BYPASS DATA SEGMENT BOUNDS\" when choosing EXIT from\n  the main menu.** This had affected every device since 1.1.0; quitting now shows\n  the credits and closes the app as intended.\n- New console command `q3e_mouse` prints what iPadOS reports for your mouse and\n  the pointer-lock state — paste it into a bug report if a mouse misbehaves.\n\nThanks to @robimart for the reports and for testing every build.\n\n## Install\n\n### Via SideStore source (recommended — auto-updates)\n| Device | Source | Source URL |\n| --- | --- | --- |\n| iPhone / iPad | Quake ports | `https://raw.githubusercontent.com/rebelancap/quake-ports/main/apps-ios.json` |\n| iPhone / iPad | All ports | `https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json` |\n| Apple Vision Pro | Quake ports | `https://raw.githubusercontent.com/rebelancap/quake-ports/main/apps-visionos.json` |\n| Apple Vision Pro | All ports | `https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json` |\n\nOn **Apple Vision Pro**, first install SideStore onto the headset with\n[iloader](https://github.com/rebelancap/iloader/releases/tag/visionos),\nthen add the source in SideStore.\n\n### Or download and sideload manually\n- `Quake3e-1.1.3-iOS.ipa` — iPhone / iPad (iOS 16+)\n- `Quake3e-1.1.3-visionOS.ipa` — Apple Vision Pro (visionOS 2+)\n\n**You bring the game:** copy your own `baseq3` folder (retail `pak0.pk3` from Steam,\nGOG, or CD) into the app at first launch or via the Files app. Nothing copyrighted\nships in these IPAs. See the [README](https://github.com/rebelancap/quake3e-ios#readme)\nfor setup, controls, and FAQ.\n\n*Built on [Quake3e](https://github.com/ec-/Quake3e) (Vulkan renderer on\nMetal via MoltenVK). GPL v2.*",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Quake 4 (openQ4)",
+      "bundleIdentifier": "com.rebelancap.openq4",
+      "developerName": "rebelancap",
+      "localizedDescription": "Quake 4 running natively on iPhone and Apple Vision Pro through openQ4, the open-source replacement for the Quake 4 engine and game code — its Vulkan renderer on Metal via MoltenVK. The full story campaign with saves, openQ4's offline Arena Campaign against bots, touch-usable in-world screens, controllers with rumble, touch sticks and gyro aim, EFX reverb, demos, data-only mods, and multiplayer between openQ4 players. On Apple Vision Pro there is a world-locked stereoscopic 3D mode with foveated rendering. Ships with no game content — you supply your own Quake 4 (q4base, patched to 1.4.2; Steam and GOG already are). The game modules remain under id Software's Quake 4 SDK EULA: free and non-commercial only.",
+      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/openq4.png",
+      "subtitle": "Quake 4 for iPhone & Vision Pro",
+      "category": "games",
+      "tintColor": "#B5832A",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "openQ4 can connect to Bluetooth game controllers.",
+          "NSBluetoothPeripheralUsageDescription": "openQ4 can connect to Bluetooth game controllers."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-11-27T23:43:21Z",
+          "downloadURL": "https://github.com/rebelancap/openQ4-ios/releases/download/v1.2.0/openq4-1.2.0-iOS.ipa",
+          "size": 770324716,
+          "buildVersion": "10200.0.2636",
+          "localizedDescription": "# openQ4 1.2.0 — Quake 4 for iPhone, iPad and Apple Vision Pro\n\nBuilt on [openQ4](https://github.com/themuffinator/openQ4) v0.15.0 \"Multiplayer Edition\"\n(1.1.0 was built on v0.14.000; this release also carries everything from v0.14.1).\n\n## What's new\n\n**The new interface, by touch and controller.** openQ4's rebuilt menus and the\nRemastered HUD are now the default on iPhone and Vision Pro: tabbed settings,\nCampaign with New Game and Chapters pages, weapon wheel (now centred so the\ntouch buttons don't cover it), scopes and animated crosshairs. Every screen\ntakes taps, drags and a controller; the keyboard appears when you tap a text\nfield, and Done saves like Return. The Remastered HUD stays clear of the touch\nbuttons. Prefer the classic Quake 4 menus? Settings → New Interface switches\nback (and forth) at any time. Installs that used the classic menus in an earlier\nbuild are moved to the new interface once.\n\n**From upstream openQ4 v0.14.1 and v0.15.0:**\n- Multiplayer your way: the Quake 2-style **Classic** ruleset with a grappling\n  hook, **Instagib**, Quad Hog, Vampiric Damage, Weapons Frenzy and weapon\n  arenas, one-tap presets on Create Server's new **Modifiers** tab, and every\n  server setting on four tabs (Match, Rules, Modifiers, Server).\n- **Buying** on servers that turn it on, with a new buy menu.\n- Netcode you can feel: your own shots draw the moment you fire, hits are\n  confirmed even when an update is lost, and a slow frame no longer costs you a\n  shot. Multiplayer needs 1.2.0 (openQ4 0.15.0) on both sides.\n- Demos less than half the size that seek in about a second.\n- Player Setup gains a HUD tab; smart weapon switching; subtitles and a\n  dialogue volume; Arena's match-start ceremony and best results; many\n  campaign, sound and bot fixes.\n- Controller rumble on firing and taking hits now comes from upstream.\n\n**Ours:**\n- **Saves from every earlier version load right where you left off** — 1.1.0,\n  1.0.0 and the pre-1.0 test builds alike.\n- Vision Pro 3D: **Stereo Depth rescaled** — 100 % now equals the old 50 % and\n  the slider goes to 200 %; a depth you had set is reset once to the new\n  default. The gun's depth is tamed so it no longer pops out at you.\n- \"Game Saved\" shows once, not twice.\n- Fixed crashes when switching between the campaign, Arena and multiplayer,\n  and when loading a mod (the Mods page now tells you a restart is needed).\n- Exit in the main menu now closes the game cleanly (it used to crash on the\n  way out).\n\n## Known limitations\n\n- **Saves made in 1.2.0 can't be loaded by older versions** (they load fine\n  forward, and 1.2.0 loads every older save).\n- Shadow mapping stays off by default (Quake 4's original stencil shadows are\n  faster on these GPUs); upstream's VR, Android and in-game updater features\n  don't apply here.\n- Cosmetic, in the new interface: thin strips at the left and right edges stay\n  unblurred behind the pause menu; dropdown rows are small for a thumb (UI\n  Scale 125 % helps); the prompt bar shows keyboard key names after touch input\n  (the entries are tappable); a few desktop-only Display rows are shown; the buy\n  menu has no touch button yet (it works by touch once open, and opens from a\n  controller or keyboard bind); the multiplayer warm-up panel is desktop-sized.\n- Not yet confirmed on device hardware for this exact build; it was tested on\n  the iPhone and Vision Pro simulators.\n\nThe download is 770 MB (iPhone / iPad) and 773 MB (Vision Pro), about 41 MB smaller\nthan 1.1.0.\n\n## Install\n\nAdd a SideStore source — openQ4 then updates itself. It is in both; add either\none (Quake ports carries just the Quake family; All ports carries every port):\n\n| Device | Source | Source URL |\n| --- | --- | --- |\n| iPhone / iPad | Quake ports | `https://raw.githubusercontent.com/rebelancap/quake-ports/main/apps-ios.json` |\n| iPhone / iPad | All ports | `https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json` |\n| Apple Vision Pro | Quake ports | `https://raw.githubusercontent.com/rebelancap/quake-ports/main/apps-visionos.json` |\n| Apple Vision Pro | All ports | `https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json` |\n\nOn Apple Vision Pro, first install SideStore onto the headset with\n[iloader](https://github.com/rebelancap/iloader/releases#release-visionos), then add the source in SideStore.\n\nOr install `openq4-1.2.0-iOS.ipa` / `openq4-1.2.0-visionOS.ipa` below with SideStore/AltStore yourself.\n\n**No game data is included.** You need your own Quake 4, patched to 1.4.2 (Steam\nand GOG releases already are); the app asks for your `q4base` folder on first launch.\n\n## Licences\n\nThe openQ4 engine and this port are GPLv3. The SP/MP game modules are built\nfrom openQ4's own `src/game` and `src/mpgame` sources, are derived\nfrom the Quake 4 SDK and remain subject to id Software's Quake 4 SDK EULA —\nnon-commercial use only, and the full version of Quake 4 is required. Like\nupstream openQ4's own releases, these builds are distributed free and with that\nEULA acknowledged; its full text is in the app (`licenses/`) and in the\nrepository. Quake 4 assets remain the property of id Software and ZeniMax Media.\nThis project is not affiliated with id Software, Raven Software, Bethesda or ZeniMax Media.\n\n## Checksums (SHA-256)\n\n```\n33c7d149586d66bbe4b241b74a314b5db58da645e9f9ed1f0d2006c29f1ef5cc  openq4-1.2.0-iOS.ipa\nfa3b2f9032f7b79c51514b1d196e4c87c2c1db615ea6385170333e9d8d0b2fb1  openq4-1.2.0-visionOS.ipa\n```",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "Apotris",
+      "bundleIdentifier": "com.rebelancap.apotris",
+      "developerName": "rebelancap",
+      "localizedDescription": "Apotris — a fast, feature-packed block-stacking game — running natively on iPhone, iPad, and Apple Vision Pro through Metal (no emulator). Marathon, Sprint, Ultra, Dig, Blitz, Zen and more, with gesture / GB-button / controller / keyboard input, display filters (Sharp / LCD / CRT), and the full skin and palette customization. Built on Apotris by akouzoukos.",
+      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/apotris.png",
+      "subtitle": "A fast, feature-packed block-stacking game",
+      "category": "games",
+      "tintColor": "#E0B451",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Apotris uses the local network to connect you with nearby players for online matches."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.1.11",
+          "date": "2026-11-05T19:36:58Z",
+          "downloadURL": "https://github.com/rebelancap/apotris-ios/releases/download/v1.1.11/Apotris-1.1.11-iOS.ipa",
+          "size": 5505992,
+          "buildVersion": "9",
+          "localizedDescription": "### Now built on Apotris v4.2.0\n\nThis release moves the port up to the latest upstream game, [Apotris v4.2.0](https://gitea.com/akouzoukos/apotris/releases/tag/v4.2.0). What that brings:\n\n- **Sonic Drop** — a new option under Settings › Handling that makes the hard drop button drop the piece without locking it\n- **Better online play** — multiplayer can now fall back to a relay when a direct connection between players isn't possible, which should help on mobile data and strict Wi-Fi. Connecting is more robust in general, and you can queue for a match in the background while you play something else\n- **If the server can't be reached**, you now get a clear error and return to the menu after about 20 seconds, instead of waiting indefinitely\n- **Fixes** — Death mode record ranking and level display, multiplayer room code entry and match result stats, a crash when stopping a song, and assorted menu and sprite fixes\n\n### Touch controls\n\n- **Swipe in from the left edge of the screen to go Back** in menus, like the rest of iOS. Two-finger tap and long-press still go Back too, and swiping in the middle of the screen still changes values\n- **The pause button only appears during a game.** It used to sit on the title screen and menus, where it did nothing\n\n### Note\n\n- A game suspended in 1.1.10 can't be continued after updating; the saved-game format changed with the new upstream version. Scores, settings and stats are unaffected.",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "DOOM",
+      "bundleIdentifier": "io.github.sithewok13.doom",
+      "developerName": "sithewok13-dev (UZDoom by its contributors)",
+      "localizedDescription": "An unofficial fan port of UZDoom, the open-source DOOM engine that carries on ZDoom and GZDoom, to iPhone and iPad. Play The Ultimate DOOM, DOOM II, Final DOOM (TNT: Evilution and The Plutonia Experiment) and the add-ons SIGIL, SIGIL II, No Rest for the Living, The Master Levels and Legacy of Rust.\n\n- Touch controls made for DOOM: a move stick where your thumb lands, drag to look\n- A weapon wheel with the game's own pictures and ammo\n- Six HUD looks, from DOOM's classic status bar to small modern pills\n- A camera: photos, bursts, selfies with the monsters, and Action Freeze\n- The sithewok cheat with a cheat menu (Noclip, Full map, Berserk...), LEVEL select, tilt aiming, 60 or 120 fps\n- LAN co-op and deathmatch (new and barely tested)\n\nYou need your own copy of DOOM (the DOOM + DOOM II re-release on Steam or GOG has every game); no game files are included. Open the app once, then copy your .wad files into Files > On My iPhone > DOOM.\n\nIt's a beta: expect bugs, and back up your saves. LAN multiplayer has never been tried between two phones and may not work.\n\nBug reports and the full guide: https://github.com/sithewok13-dev/UZDoom/tree/ios\n\nNot affiliated with or endorsed by id Software, Bethesda, Nightdive Studios or the UZDoom team.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/branding/misc/appicon.png",
+      "subtitle": "DOOM, DOOM II and Final DOOM, with touch controls",
+      "category": "games",
+      "tintColor": "#B3261E",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/docs/ios/screenshots/e3m6-inferno.jpg",
+          "width": 1600,
+          "height": 739
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/docs/ios/screenshots/selfie.jpg",
+          "width": 1600,
+          "height": 739
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/docs/ios/screenshots/freeze.jpg",
+          "width": 1600,
+          "height": 739
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/docs/ios/screenshots/cyberdemon.jpg",
+          "width": 1600,
+          "height": 739
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/docs/ios/screenshots/bfg-blast.jpg",
+          "width": 1600,
+          "height": 739
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/UZDoom/ios/docs/ios/screenshots/classic-hud.jpg",
+          "width": 1600,
+          "height": 739
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "DOOM finds and plays LAN games with other phones on this Wi-Fi.",
+          "NSPhotoLibraryAddUsageDescription": "The CAMERA button saves your photos, bursts and selfies of the game to Photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.48",
+          "date": "2026-11-18T06:06:30Z",
+          "downloadURL": "https://github.com/sithewok13-dev/UZDoom/releases/download/ios-v0.1/DOOM.ipa",
+          "size": 39432823,
+          "buildVersion": "48",
+          "localizedDescription": "The first numbered release. What you get:\n- A game picker.\n- Touch controls made for DOOM.\n- A weapon wheel.\n- Your choice of HUD.\n- A camera.\n- The sithewok cheat.\n- LEVEL.\n- Tilt aiming (GYRO)\n\nFull notes: https://github.com/sithewok13-dev/UZDoom/releases/tag/ios-v0.1",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "DOOM 3",
+      "bundleIdentifier": "com.sithewok.doom3",
+      "developerName": "sithewok13-dev",
+      "localizedDescription": "The original 2004 DOOM 3 and its expansion Resurrection of Evil, in one app, on dhewm3, the open-source DOOM 3 engine.\n\n- Touch controls made for it: a move stick under your left thumb with a run marker, drag to look, FIRE with JUMP, CROUCH, RELOAD and the flashlight round it\n- A weapon wheel with every weapon and its ammo\n- Tilt aiming (gyro), look speed, SAVE and LOAD pages with quick save and quick load on a hold, button opacity\n- CAMERA: photos, selfies, bursts, Action Freeze (stop the world and fly a camera round it) and a cinematic burst\n- The PDA by touch\n- A main menu laid out for the phone\n- A cheat mode: god mode, every weapon with endless ammo, a cheat menu (Noclip, Notarget, Slow motion), and a level list\n- Multiplayer and LibreCoop's co-op (not tested between two phones yet)\n- Sound with the phone on silent\n\nYou need your own copy of the original DOOM 3 (Steam or GOG, both include it alongside the BFG Edition, whose files don't work): no game files are included. Open the app once, then copy pak000.pk4 to pak008.pk4 from the game's base folder into Files > On My iPhone > DOOM 3 > base (and Resurrection of Evil's d3xp files into d3xp).\n\nIt's an unofficial beta: expect bugs, and save often. Full guide: https://github.com/sithewok13-dev/doom3-ios/releases/latest\n\nBuilt on dhewm3 by Daniel Gibson and contributors, from id Software's DOOM 3 GPL source, and on Tom Kidd's DOOM3-iOS. Free software under the GNU GPL v3. Not affiliated with or endorsed by id Software, Bethesda Softworks, ZeniMax Media or Microsoft.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/doom3-ios/ios/ios/icons/1-face.png",
+      "subtitle": "DOOM 3 and Resurrection of Evil, with touch controls.",
+      "category": "games",
+      "tintColor": "#B3261E",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/doom3-ios/ios/docs/ios/screenshots/cyberdemon-bfg.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/doom3-ios/ios/docs/ios/screenshots/imp-flashlight.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/doom3-ios/ios/docs/ios/screenshots/hell-plasma.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/doom3-ios/ios/docs/ios/screenshots/revenant-shotgun.jpg",
+          "width": 1560,
+          "height": 720
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "DOOM 3 uses Bluetooth to talk to your game controller.",
+          "NSLocalNetworkUsageDescription": "DOOM 3 finds and joins multiplayer games on your Wi-Fi.",
+          "NSMotionUsageDescription": "DOOM 3 can aim with your phone's movement (Gyro in the menu button's tray).",
+          "NSPhotoLibraryAddUsageDescription": "The camera button saves your photos and selfies of the game to Photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-29T08:57:02Z",
+          "downloadURL": "https://github.com/sithewok13-dev/doom3-ios/releases/download/ios-latest/DOOM3-iOS-unsigned.ipa",
+          "size": 10742492,
+          "buildVersion": "79",
+          "localizedDescription": "Build 79 · 2026-12-29: the newest build, rebuilt on every change.\n\nFull notes: https://github.com/sithewok13-dev/doom3-ios/blob/ios/docs/ios/RELEASE_NOTES.md",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Wolf3D",
+      "bundleIdentifier": "io.github.sithewok13.wolf3d",
+      "developerName": "sithewok13-dev",
+      "localizedDescription": "An unofficial fan port of ECWolf, the Wolfenstein 3D source port, to iPhone and iPad: play Wolfenstein 3D, Spear of Destiny and its two mission packs with touch controls made for them.\n\n- Widescreen at a steady 60 frames a second\n- A move stick wherever your thumb lands, drag to turn\n- A weapon wheel, and quick save / quick load with a short hold\n- Six HUD looks, from modern pills to the original status bar\n- A camera: photos, bursts, selfies with BJ and the enemies around you, and Action Freeze\n- The sithewok cheat (god mode, every weapon and key, noclip) and a list to jump to any level\n- Both games in one app\n\nYou need your own copy of the game (GOG or Steam); no game files are included. Open the app once, then copy the game's files into Files > On My iPhone > Wolf3D.\n\nIt's a beta: expect bugs, and back up your saves. No multiplayer.\n\nSetup guide: https://github.com/sithewok13-dev/ECWolf/blob/ios/docs/ios/README.md\n\nNot affiliated with or endorsed by id Software, ZeniMax, Bethesda or Microsoft, or by the ECWolf developers.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/ECWolf/ios/src/macosx/icon.iconset/icon_512x512@2x.png",
+      "subtitle": "Wolfenstein 3D and Spear of Destiny, with touch controls",
+      "category": "games",
+      "tintColor": "#B0302A",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/ECWolf/ios/docs/ios/screenshots/mecha-hitler.jpg",
+          "width": 1600,
+          "height": 736
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/ECWolf/ios/docs/ios/screenshots/selfie.jpg",
+          "width": 1600,
+          "height": 675
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/ECWolf/ios/docs/ios/screenshots/e1m1-cells.jpg",
+          "width": 1600,
+          "height": 736
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/ECWolf/ios/docs/ios/screenshots/action-freeze.jpg",
+          "width": 1600,
+          "height": 675
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/ECWolf/ios/docs/ios/screenshots/spear-death-knight.jpg",
+          "width": 1600,
+          "height": 736
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "The CAMERA button saves your photos, bursts and selfies of the game to Photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.30",
+          "date": "2026-12-26T17:09:49Z",
+          "downloadURL": "https://github.com/sithewok13-dev/ECWolf/releases/download/ios-latest/Wolf3D-ios.ipa",
+          "size": 1888377,
+          "buildVersion": "30",
+          "localizedDescription": "Build 30 · 2026-12-26: the newest build, rebuilt on every change.\n\nFull guide: https://github.com/sithewok13-dev/ECWolf/blob/ios/docs/ios/README.md",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Half-Life",
+      "bundleIdentifier": "com.sithewok.xash3d",
+      "developerName": "sithewok13-dev",
+      "localizedDescription": "An unofficial fan port of Xash3D FWGS to iPhone: play Half-Life, Half-Life: Opposing Force, Half-Life: Blue Shift and Counter-Strike 1.6 (experimental) with touch controls, picked on the app's own Choose a game screen.\n\n- Touch controls: a move stick where your thumb lands, drag to look, a weapon wheel\n- SAVE and LOAD: tap for the game's menus, hold to quick save and quick load\n- Tilt aiming (gyro), 60 or 120 frames a second\n- A camera: photos, selfies with the characters near you, bursts, and Action Freeze, a free camera around a frozen moment\n- A cheat (type sithewok): god mode, all weapons, endless ammo, a cheat menu (noclip, notarget, slow motion, low gravity), and LEVEL to jump to any chapter\n- Experimental: Half-Life co-op for up to 4 players, Multiplayer Modes, and Counter-Strike 1.6\n\nYou need your own Steam copy of Half-Life (and of Opposing Force, Blue Shift or Counter-Strike to play those); no game files are included. Open the app once, then copy the game folders (valve, gearbox, bshift, cstrike) into Files > On My iPhone > Half-Life.\n\nIt's a beta, tested on one iPhone: expect bugs, and back up your saves. Multiplayer has had the least testing.\n\nSetup guide: https://github.com/sithewok13-dev/xash3d-fwgs#readme\n\nNot affiliated with or endorsed by Valve or Gearbox Software, or by the Xash3D FWGS developers.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/engine/platform/ios/icons/1-gman.png",
+      "subtitle": "Half-Life, Opposing Force, Blue Shift and Counter-Strike 1.6",
+      "category": "games",
+      "tintColor": "#F08C00",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/gargantua.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/zombie-headcrabs.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/surface-tension-marines.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/black-mesa-lobby.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/opposing-force-m249.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/blue-shift-marines.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/xen.jpg"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Multiplayer: hosting and joining games with friends on your Wi-Fi.",
+          "NSMicrophoneUsageDescription": "Microphone permissions are required for voice chat",
+          "NSMotionUsageDescription": "Motion data is used for optional gyro aiming.",
+          "NSPhotoLibraryAddUsageDescription": "Photo mode saves your photos and selfies to Photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-29T21:50:41Z",
+          "downloadURL": "https://github.com/sithewok13-dev/xash3d-fwgs/releases/download/ios-latest/Xash3D-iOS-unsigned.ipa",
+          "size": 16015541,
+          "buildVersion": "121",
+          "localizedDescription": "Build 121 · 2026-12-29: the newest build, rebuilt on every change.\n\nFull guide: https://github.com/sithewok13-dev/xash3d-fwgs/blob/master/Documentation/ios-release-notes.md",
+          "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "Raze",
+      "bundleIdentifier": "io.github.sithewok13.raze",
+      "developerName": "sithewok13-dev",
+      "localizedDescription": "Play the classic Build engine shooters on iPhone and iPad: Duke Nukem 3D (Atomic Edition, World Tour and the add-ons), Blood (with Cryptic Passage), Shadow Warrior (with its add-ons), Redneck Rampage (with Rides Again) and PowerSlave (Exhumed). It's an unofficial port of Raze, by Christoph Oelckers and the Raze team.\n\n- One app, every game: a picker shows a card for each game you copied in.\n- Touch controls: a move stick under your left thumb, drag to look, FIRE with JUMP, USE and CROUCH round it, and a weapon wheel with each weapon's own picture.\n- A button for every item you carry (medkit, jetpack, night vision...), with the item's own picture.\n- Six HUD looks, among them the game's own status bar split into two corners.\n- 60 or 120 frames a second, tilt aiming, sharp or smooth pixels, game controllers.\n- CAMERA: photos, bursts, selfies with the enemies posing, Action Freeze and a cinematic burst.\n- A cheat (sithewok): god mode, all weapons, full ammo, walk through walls, jump to any level.\n- LAN multiplayer on Wi-Fi (Duke, Redneck, Blood, Shadow Warrior): not yet tried between real phones.\n\nYou need your own copies of the games (GOG or Steam); no game files are included. Open the app once, then copy each game's folder into Files > On My iPhone > Raze.\n\nIt's a beta: expect bugs, and back up your saves.\n\nGuide: https://github.com/sithewok13-dev/Raze-iOS-/tree/ios\n\nNot affiliated with or endorsed by the games' makers or rights holders, or by the Raze developers. Free software under the GNU GPL v2 and the BUILD licence.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/ios/icons/1-duke.png",
+      "subtitle": "Duke 3D, Blood, Shadow Warrior and more, with touch controls",
+      "category": "games",
+      "tintColor": "#E8641E",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/duke-classic-hud.jpg",
+          "width": 1600,
+          "height": 737
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/blood-tommygun.jpg",
+          "width": 1600,
+          "height": 737
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/sw-katana.jpg",
+          "width": 1600,
+          "height": 737
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/redneck-shotgun.jpg",
+          "width": 1600,
+          "height": 737
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/powerslave-mummy.jpg",
+          "width": 1600,
+          "height": 737
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/duke-pipebomb.jpg",
+          "width": 1600,
+          "height": 737
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "LAN games: Raze finds and joins games of other players on this Wi-Fi.",
+          "NSPhotoLibraryAddUsageDescription": "The CAMERA button saves your photos, bursts and selfies of the game to Photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.142",
+          "date": "2026-12-29T22:12:43Z",
+          "downloadURL": "https://github.com/sithewok13-dev/Raze-iOS-/releases/download/ios-latest/Raze.ipa",
+          "size": 23585113,
+          "buildVersion": "142",
+          "localizedDescription": "Build 142 · 2026-12-29: the newest build, rebuilt on every change.\n\nFull guide: https://github.com/sithewok13-dev/Raze-iOS-/blob/ios/ios/RELEASE_NOTES.md",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Sam FE",
+      "bundleIdentifier": "io.github.sithewok13.serioussam.fe",
+      "developerName": "sithewok13-dev",
+      "localizedDescription": "Serious Sam: The First Encounter on your iPhone, on Croteam's open-source Serious Engine 1.\n\nWhat makes it fun:\n- Touch controls made for Serious Sam: a move stick where your left thumb lands, drag anywhere to look, FIRE, JUMP, USE and CROUCH, and a look speed you can set.\n- A weapon wheel: slide off NEXT WPN or PREV WPN and every weapon you carry is round your thumb.\n- CAMERA: photos, bursts, selfies with up to 48 enemies posing round Sam, Action Freeze (stop the fight and fly the camera round it) and a cinematic burst. Photos go to your Photos app.\n- A cheat for relaxed play (sithewok): god mode, endless ammo, flying, walking through walls and a list of every level.\n- Tilt aiming, 60 or 120 frames a second, quick save and load on a short hold, and a HUD that fits notched screens.\n- Network games with friends on the same Wi-Fi (little tested so far).\n\nYou need your own PC copy of the game: no game files are included. After installing, open the app once, then copy the game's files into Files > On My iPhone > Sam FE. Full guide: https://github.com/sithewok13-dev/SeriousSamClassic/releases/latest\n\nIt's an unofficial beta: expect bugs, and please report them at https://github.com/sithewok13-dev/SeriousSamClassic/issues\n\nBuilt on tx00100xt's SeriousSamClassic (https://github.com/tx00100xt/SeriousSamClassic). Unofficial, not affiliated with Croteam or Devolver Digital. Free software under the GNU GPL v2.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/SamTFE/serioussam.png",
+      "subtitle": "The First Encounter on iPhone, with touch controls.",
+      "category": "games",
+      "tintColor": "#E8A33D",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/fe-kleer-horde-minigun.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/fe-selfie-crowd.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/fe-karnak-temple.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/fe-karnak-pyramid.jpg"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Multiplayer finds, hosts and joins games on your Wi-Fi.",
+          "NSMotionUsageDescription": "Turning the device aims, while tilt aiming is on (hold MENU to set it).",
+          "NSPhotoLibraryAddUsageDescription": "CAMERA saves your photos and selfies of the game to your photo library."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.46",
+          "date": "2026-12-26T01:50:59Z",
+          "downloadURL": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/download/ios-latest/serioussam-ios.ipa",
+          "size": 8141289,
+          "buildVersion": "46",
+          "localizedDescription": "Build 46 · 2026-12-26: the newest build, rebuilt on every change.\n\nFull guide: https://github.com/sithewok13-dev/SeriousSamClassic/blob/ios/ios/RELEASE_NOTES.md",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Sam SE",
+      "bundleIdentifier": "io.github.sithewok13.serioussam.se",
+      "developerName": "sithewok13-dev",
+      "localizedDescription": "Serious Sam: The Second Encounter on your iPhone, on Croteam's open-source Serious Engine 1.\n\nWhat makes it fun:\n- Touch controls made for Serious Sam: a move stick where your left thumb lands, drag anywhere to look, FIRE, JUMP, USE and CROUCH, and a look speed you can set.\n- A weapon wheel: slide off NEXT WPN or PREV WPN and every weapon you carry is round your thumb.\n- CAMERA: photos, bursts, selfies with up to 48 enemies posing round Sam, Action Freeze (stop the fight and fly the camera round it) and a cinematic burst. Photos go to your Photos app.\n- A cheat for relaxed play (sithewok): god mode, endless ammo, flying, walking through walls and a list of every level.\n- Tilt aiming, 60 or 120 frames a second, quick save and load on a short hold, and a HUD that fits notched screens.\n- Network games with friends on the same Wi-Fi (little tested so far).\n\nYou need your own PC copy of the game: no game files are included. After installing, open the app once, then copy the game's files into Files > On My iPhone > Sam SE. Full guide: https://github.com/sithewok13-dev/SeriousSamClassic/releases/latest\n\nIt's an unofficial beta: expect bugs, and please report them at https://github.com/sithewok13-dev/SeriousSamClassic/issues\n\nBuilt on tx00100xt's SeriousSamClassic (https://github.com/tx00100xt/SeriousSamClassic). Unofficial, not affiliated with Croteam or Devolver Digital. Free software under the GNU GPL v2.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/SamTSE/serioussamse.png",
+      "subtitle": "The Second Encounter on iPhone, with touch controls.",
+      "category": "games",
+      "tintColor": "#C8572B",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/se-selfie-horde.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/se-kleer-minigun.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/se-action-freeze.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/se-biomech-minigun.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/SeriousSamClassic/ios/docs/ios/screenshots/se-cannon-beheaded.jpg"
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Multiplayer finds, hosts and joins games on your Wi-Fi.",
+          "NSMotionUsageDescription": "Turning the device aims, while tilt aiming is on (hold MENU to set it).",
+          "NSPhotoLibraryAddUsageDescription": "CAMERA saves your photos and selfies of the game to your photo library."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.1.46",
+          "date": "2026-12-26T01:50:59Z",
+          "downloadURL": "https://github.com/sithewok13-dev/SeriousSamClassic/releases/download/ios-latest/serioussamse-ios.ipa",
+          "size": 8405305,
+          "buildVersion": "46",
+          "localizedDescription": "Build 46 · 2026-12-26: the newest build, rebuilt on every change.\n\nFull guide: https://github.com/sithewok13-dev/SeriousSamClassic/blob/ios/ios/RELEASE_NOTES.md",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Keen",
+      "bundleIdentifier": "io.github.sithewok13.keen",
+      "developerName": "sithewok13-dev",
+      "localizedDescription": "Play Commander Keen 1 to 6 and Keen Dreams on iPhone and iPad. It's an unofficial port of Commander Genius, the open-source Keen engine by Gerstrong and its contributors.\n\n- Seven games in one app: Keen 1 to 3, Keen 4 and 5, Keen 6 and Keen Dreams, picked from a list.\n- Touch controls: a stick under your left thumb, JUMP, POGO and FIRE under your right (THROW in Keen Dreams).\n- STATUS for the status screen and Keen 4 to 6's wrist computer.\n- SAVE and LOAD: a tap opens the menu, a short hold quick saves or quick loads.\n- Keen Dreams v1.13 and v1.93.\n- A cheat (sithewok): every item, invincible, walk through walls, endless jumps.\n- See-through buttons and an FPS readout.\n\nYou need the games' own DOS files (Commander Keen on Steam or GOG has Keen 1 to 5; the Keen 1 and Keen 4 shareware is free). No game files are included. Open the app once, then copy each game's folder into Files > On My iPhone > Keen > games.\n\nIt's a first release: expect bugs, and back up your saves.\n\nGuide: https://github.com/sithewok13-dev/Commander-Genius/tree/ios\n\nNot affiliated with or endorsed by id Software, Bethesda, Softdisk or the Commander Genius project. Free software under the GNU GPL v2.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/vfsroot/cglogo512.png",
+      "subtitle": "Commander Keen 1-6 and Keen Dreams with touch controls",
+      "category": "games",
+      "tintColor": "#2E9E3E",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen6-action.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen5-omegamatic.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen1-mars.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen2-vorticon-ship.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen-dreams.png",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.22",
+          "date": "2026-12-26T01:32:31Z",
+          "downloadURL": "https://github.com/sithewok13-dev/Commander-Genius/releases/download/ios-latest/Keen-ios.ipa",
+          "size": 3388081,
+          "buildVersion": "22",
+          "localizedDescription": "Build 22 · 2026-12-26: the newest build, rebuilt on every change.\n\nFull guide: https://github.com/sithewok13-dev/Commander-Genius/blob/ios/README.md",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Dark Forces",
+      "bundleIdentifier": "com.sithewok.darkforces",
+      "developerName": "sithewok13-dev",
+      "localizedDescription": "Play Star Wars: Dark Forces on iPhone and iPad: the Dark Forces Remaster (with its HD graphics) or the original 1995 game. It's an unofficial port of The Force Engine, by Lucius (luciusDXL) and the TFE contributors.\n\n- The whole game, from the Agent menu to the Arc Hammer, with its music and sound; menus and briefings by touch.\n- The Remaster's HD graphics, on and off with HD in the tray.\n- Touch controls: a move stick under your left thumb, drag to look, FIRE, ALT, JUMP, CROUCH, USE and MAP, and a weapon wheel with each weapon's own picture.\n- Buttons for your items: PDA, headlamp, IR goggles, gas mask and ice cleats\n- Quick save and quick load on a short hold.\n- 60 or 120 frames a second, tilt aiming, see-through buttons.\n- CAMERA: photos, bursts, group selfies with the enemies posing, Action Freeze and a cinematic burst.\n- A cheat (sithewok): god mode, every weapon, full ammo, fly, walk through walls, jump to any mission.\n- AUTOPLAY: Kyle fights by himself, for screen recordings.\n\nYou need your own copy of Dark Forces (Steam or GOG); no game files are included. Open the app once, then copy your game folder into Files > On My iPhone > Dark Forces.\n\nIt's a beta: expect bugs, and back up your saves. Dark Forces has no multiplayer.\n\nGuide: https://github.com/sithewok13-dev/TheForceEngine/tree/ios\n\nNot affiliated with or endorsed by Lucasfilm, Disney, LucasArts, Nightdive Studios or The Force Engine project. Free software under the GNU GPL v2.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/ios/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+      "subtitle": "Star Wars: Dark Forces with touch controls",
+      "category": "games",
+      "tintColor": "#D9A21B",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-stormtroopers.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/executor-firefight.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/jabba-mortar.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper-phase2.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-officers.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/executor-stormtroopers.jpg",
+          "width": 1560,
+          "height": 720
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/executor-hangar.jpg",
+          "width": 1560,
+          "height": 720
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Dark Forces uses Bluetooth to talk to your game controller.",
+          "NSMotionUsageDescription": "Turning the device aims, while tilt aiming is on (hold MENU to set it).",
+          "NSPhotoLibraryAddUsageDescription": "CAMERA saves your photos and selfies of the game to your photo library."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-25T19:38:56Z",
+          "downloadURL": "https://github.com/sithewok13-dev/TheForceEngine/releases/download/ios-latest/DarkForces-iOS-unsigned.ipa",
+          "size": 21313038,
+          "buildVersion": "43",
+          "localizedDescription": "Build 43 · 2026-12-25: the newest build, rebuilt on every change.\n\nFull guide: https://github.com/sithewok13-dev/TheForceEngine/blob/ios/docs/ios/README.md",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "OpenJKDF2",
+      "bundleIdentifier": "org.openjkdf2.openjkdf2",
+      "developerName": "OpenJKDF2 contributors, iOS port by sithewok13-dev",
+      "localizedDescription": "An unofficial fan port of OpenJKDF2 to iPhone and iPad: play Star Wars Jedi Knight: Dark Forces II (1997) with on-screen touch controls, a game controller or a keyboard, and multiplayer.\n\nYou need your own copy of the game (GOG or Steam); no game files are included. Open the app once, then copy the game's Episode, Resource and MUSIC folders into Files > On My iPhone > OpenJKDF2 > jk1.\n\nIt's a beta: expect bugs, and back up your saves.\n\nSetup guide: https://github.com/sithewok13-dev/OpenJKDF2-iOS/blob/HEAD/docs/ios/README.md\n\nNot affiliated with or endorsed by Lucasfilm, Disney or LucasArts, or by the OpenJKDF2 developers.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/HEAD/packaging/ios/icons/jk/1-red.png",
+      "subtitle": "Jedi Knight: Dark Forces II, with touch controls",
+      "category": "games",
+      "tintColor": "#A43FB0",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/HEAD/docs/ios/screenshots/dual-sabers-touch.jpg",
+          "width": 1600,
+          "height": 736
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/HEAD/docs/ios/screenshots/selfie-surrender.jpg",
+          "width": 1600,
+          "height": 736
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/HEAD/docs/ios/screenshots/selfie-probes.jpg",
+          "width": 1600,
+          "height": 736
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Multiplayer finds and connects to the other players' devices on your Wi-Fi network.",
+          "NSMotionUsageDescription": "Turning the device aims, while gyro aiming is on (hold MENU to set it).",
+          "NSPhotoLibraryAddUsageDescription": "The CAMERA button saves its photos to your library."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.9",
+          "date": "2026-12-29T19:26:03Z",
+          "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-iOS-unsigned.ipa",
+          "size": 8360829,
+          "buildVersion": "200",
+          "localizedDescription": "Build 200 · 2026-12-29: the newest build, rebuilt on every change.\n\nFull guide: https://github.com/sithewok13-dev/OpenJKDF2-iOS/blob/claude/openjkdf2-ios-build-2gcr9s/docs/ios/RELEASE_NOTES.md",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "OpenMoTS",
+      "bundleIdentifier": "org.openjkdf2.openjkdf2.mots",
+      "developerName": "OpenJKDF2 contributors, iOS port by sithewok13-dev",
+      "localizedDescription": "An unofficial fan port of OpenJKDF2 to iPhone and iPad, for the expansion Star Wars Jedi Knight: Mysteries of the Sith (1998). Same engine and touch controls as OpenJKDF2, in a separate app with its own files and saves. It has had less testing than OpenJKDF2.\n\nYou need your own copy of the game (GOG or Steam); no game files are included. Open the app once, then copy the game's Episode, Resource and MUSIC folders into Files > On My iPhone > OpenMoTS > mots.\n\nIt's a beta: expect bugs, and back up your saves.\n\nSetup guide: https://github.com/sithewok13-dev/OpenJKDF2-iOS/blob/HEAD/docs/ios/README.md#mysteries-of-the-sith\n\nNot affiliated with or endorsed by Lucasfilm, Disney or LucasArts, or by the OpenJKDF2 developers.",
+      "iconURL": "https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/HEAD/packaging/ios/icons/mots/1-mara.png",
+      "subtitle": "Mysteries of the Sith, with touch controls",
+      "category": "games",
+      "tintColor": "#7D2D9A",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/HEAD/docs/ios/screenshots/mots-duel.jpg",
+          "width": 1600,
+          "height": 736
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/HEAD/docs/ios/screenshots/dual-sabers-touch.jpg",
+          "width": 1600,
+          "height": 736
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Multiplayer finds and connects to the other players' devices on your Wi-Fi network.",
+          "NSMotionUsageDescription": "Turning the device aims, while gyro aiming is on (hold MENU to set it).",
+          "NSPhotoLibraryAddUsageDescription": "The CAMERA button saves its photos to your library."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.9.9",
+          "date": "2026-12-29T19:26:03Z",
+          "downloadURL": "https://github.com/sithewok13-dev/OpenJKDF2-iOS/releases/download/ios-latest/OpenJKDF2-MotS-iOS-unsigned.ipa",
+          "size": 6147719,
+          "buildVersion": "200",
+          "localizedDescription": "Build 200 · 2026-12-29: the newest build, rebuilt on every change.\n\nFull guide: https://github.com/sithewok13-dev/OpenJKDF2-iOS/blob/claude/openjkdf2-ios-build-2gcr9s/docs/ios/RELEASE_NOTES.md",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "Rush Hours",
+      "bundleIdentifier": "com.rushhours.app",
+      "developerName": "Imelein",
+      "localizedDescription": "Slide the cars. Free the red one.\n\nRush Hours is a sliding-block traffic puzzle. Cars and trucks only move forward and backward in their lane: find the right order to clear a path and drive the red car out of the gridlock. Simple to learn, hard to master.\n\nA CAMPAIGN ON A WORLD MAP\n• 700+ levels, from 6-move warm-ups to 63-move brain-burners\n• 6×6, 7×7 and 8×8 grids, through themed zones\n• Done with the campaign? Generate new levels on your phone, from Easy to Master\n\nA NEW CHALLENGE EVERY DAY\n• Daily Challenge: the same puzzle for everyone, one try, no hints, no undo\n• Weekly Challenge: a big puzzle that lasts all week\n• Replay the last 90 days of daily puzzles as practice\n\nPLAY EVERY DAY\n• 3 stars for the minimum number of moves, and the optimal solution replayed after a win\n• Daily streak with a calendar, streak freezes, daily missions, XP and 80+ achievements\n• 40+ board themes, car skins and win effects, all unlocked by playing: none of them are for sale\n• Home screen widget: your streak and the daily challenge\n\nCREATE AND SHARE\nBuild your own puzzles in the level creator: the game checks that they can be solved and counts their minimum moves. Share them with a QR code or a link.\n\nPLAY WITH FRIENDS (OPTIONAL)\nHost a small multiplayer server (Docker) and invite your friends: a private daily challenge with rankings and live 1v1 duels. There is no central server: the app only connects to servers you join yourself.\n\nFAIR AND RESPECTFUL\n• No ads, no in-app purchases, no tracking, no account\n• Works offline; export your save to move to a new phone\n• Light and dark mode, playable with VoiceOver\n• English, French and Serbian\n\nSource code: [Rush Hours on GitHub](https://github.com/ekomlenovic/rush%5Fhour%5Fios%5Fandroid)",
+      "iconURL": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/store-listing/icon-512.png",
+      "subtitle": "Slide the cars, free the red one.",
+      "category": "games",
+      "tintColor": "#E5A019",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/store-listing/en/phone/01-gameplay.png",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/store-listing/en/phone/02-map.png",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/store-listing/en/phone/03-daily.png",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/store-listing/en/phone/04-stars.png",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/store-listing/en/phone/05-streak.png",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/store-listing/en/phone/06-garage.png",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/store-listing/en/phone/07-creator.png",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ekomlenovic/rush_hour_ios_android/refs/heads/main/store-listing/en/phone/08-friends.png",
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Rush Hours uses the camera to scan a level or server invitation QR code.",
+          "NSLocalNetworkUsageDescription": "Rush Hours connects to the multiplayer server you join, which can be on your local network."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-11-10T00:00:00Z",
+          "downloadURL": "https://github.com/ekomlenovic/rush_hour_ios_android/releases/download/v2.2.2-b70/rush-hours-unsigned.ipa",
+          "size": 19091977,
+          "buildVersion": "70",
+          "localizedDescription": "What's new:\n• The 3 daily missions now give 200 XP\n• XP bonuses: every day in a row with your missions done or the daily challenge won boosts all the XP you earn, up to ×3\n• An \"XP bonus\" card in your profile, and your bonus at the end of your XP bar\n• Your level has its own emblem, also next to your nickname in multiplayer\n• The streak flame and the freeze snowflake open their own screen",
+          "minOSVersion": "16.4"
+        }
+      ]
+    },
+    {
+      "name": "Iridium",
+      "bundleIdentifier": "software.iridium",
+      "developerName": "Iridium",
+      "localizedDescription": "Play Windows and console games on iPhone and iPad. Bring your own games.",
+      "iconURL": "https://raw.githubusercontent.com/intraducine/iridium/109c92e8cbaff7a36f0f1eca5cd9f6e8b775b2df/iridium/apps/ios/App/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "subtitle": "Windows and console games.",
+      "category": "games",
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Iridium uses the local network to communicate with AltServer and local JIT helpers."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-10-04T02:20:31Z",
+          "downloadURL": "https://github.com/intraducine/iridium/releases/download/v0.2.0/Iridium-unsigned.ipa",
+          "size": 399916792,
+          "buildVersion": "115.1",
+          "minOSVersion": "18.0"
+        }
+      ]
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "localizedDescription": "MiniWatts reads the iPhone's own power management sensors and shows what is actually flowing: charger input in watts, what reaches the battery, rail voltages and currents, every temperature sensor placed on a map of the phone, the USB-PD profiles the charger offers, and a history of each charge.\n\nIt reads private system frameworks, so it is sideload-only and can never be on the App Store. It was built and verified on an iPhone Air; sensor names and scaling differ between models, so some readings may be wrong on yours.\n\nIncludes a Home Screen and Lock Screen widget, a charging Live Activity and a floating Picture in Picture meter. The widget and the Live Activity live in an app extension: signing it takes one more App ID, and LiveContainer cannot run extensions, so installed there MiniWatts has neither.\n\nFree and open source: https://github.com/ResistanceTo/MiniWatts",
+      "iconURL": "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/icon.png",
+      "subtitle": "Live charge power, battery and thermal sensors.",
+      "category": "utilities",
+      "tintColor": "#0086B3",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/screenshots/power.jpg",
+          "width": 1260,
+          "height": 2736
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/screenshots/thermal.jpg",
+          "width": 1260,
+          "height": 2736
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/screenshots/adapter.jpg",
+          "width": 1260,
+          "height": 2736
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/screenshots/history.jpg",
+          "width": 1260,
+          "height": 2736
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "When you enable precise battery readings, MiniWatts uses the local network to connect to this device’s battery diagnostics service."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.9.0",
+          "date": "2026-12-30T02:11:18Z",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.9.0/MiniWatts-unsigned.ipa",
+          "size": 5053770,
+          "buildVersion": "32",
+          "localizedDescription": "Release notes: https://github.com/ResistanceTo/MiniWatts/releases/tag/v1.9.0",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "OpenD2K",
+      "bundleIdentifier": "com.opend2k.app",
+      "developerName": "OpenD2K",
+      "localizedDescription": "An open-source rebuild of Dune 2000. Needs iOS 17 or later and your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/OpenD2K/opend2k/HEAD/assets/icon/png/opend2k-square-1024.png",
+      "subtitle": "Dune 2000, rebuilt.",
+      "category": "games",
+      "tintColor": "#C98A3B",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "OpenD2K uses Bluetooth only to connect game controllers. It does not look for or connect to any other devices.",
+          "NSCameraUsageDescription": "OpenD2K reads the QR code another device shows on its \"Receive files over Wi-Fi\" page, to send your game files to it (Send to another device). Nothing is recorded.",
+          "NSLocalNetworkUsageDescription": "OpenD2K finds and joins multiplayer games on your local network and receives your game files from your phone or computer (Receive files over Wi-Fi)."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.0.8",
+          "date": "2026-12-27T19:42:00Z",
+          "downloadURL": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.8/OpenD2K-0.0.8-ios-unsigned.ipa",
+          "size": 90668761,
+          "buildVersion": "1",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "OpenAoK",
+      "bundleIdentifier": "org.openaok.game",
+      "developerName": "Zaydme",
+      "localizedDescription": "An open-source engine for Age of Empires II: The Age of Kings. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/Zaydme/openaok/HEAD/docs/public/images/logo.png",
+      "subtitle": "Age of Empires II engine.",
+      "category": "games",
+      "tintColor": "#8B5A2B",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.7.1",
+          "date": "2026-12-05T01:14:49Z",
+          "downloadURL": "https://github.com/Zaydme/openaok/releases/download/v0.7.1/OpenAoK-v0.7.1.ipa",
+          "size": 3112926,
+          "buildVersion": "24",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "RAtouch",
+      "bundleIdentifier": "com.chrissotraidis.ratouch",
+      "developerName": "chrissotraidis",
+      "localizedDescription": "The original Red Alert engine with touch controls. Designed for iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/ratouch/HEAD/apple/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "subtitle": "Red Alert, made for iPad.",
+      "category": "games",
+      "tintColor": "#B22222",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.3",
+          "date": "2026-11-26T06:55:15Z",
+          "downloadURL": "https://github.com/chrissotraidis/ratouch/releases/download/v0.1.3/RAtouch-v0.1.3-unsigned.ipa",
+          "size": 2525861,
+          "buildVersion": "4",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "PeonPad (Preview)",
+      "bundleIdentifier": "org.peonpad.ios",
+      "developerName": "chrissotraidis",
+      "localizedDescription": "Warcraft II on the Stratagus engine, with touch controls. Designed for iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/peonpad/HEAD/platform/apple/ios/PeonPadAssets.xcassets/AppIcon.appiconset/PeonPadIcon.png",
+      "subtitle": "Warcraft II, made for iPad.",
+      "category": "games",
+      "tintColor": "#3E7C3A",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-11-26T06:55:08Z",
+          "downloadURL": "https://github.com/chrissotraidis/peonpad/releases/download/v0.1.1-preview.4/PeonPad-0.1.1-preview.4-unsigned.ipa",
+          "size": 3545818,
+          "buildVersion": "8",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "CaesarPad (Preview)",
+      "bundleIdentifier": "com.chrissotraidis.caesarpad",
+      "developerName": "chrissotraidis",
+      "localizedDescription": "Caesar III on the open-source Augustus engine, with touch controls. Designed for iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/caesarpad/HEAD/assets/ios/AppIcon.png",
+      "subtitle": "Caesar III, made for iPad.",
+      "category": "games",
+      "tintColor": "#9C2F2F",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-11-26T06:54:49Z",
+          "downloadURL": "https://github.com/chrissotraidis/caesarpad/releases/download/v0.1.1-preview.3/CaesarPad-0.1.1-preview.3-unsigned.ipa",
+          "size": 24590605,
+          "buildVersion": "3",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Emerald Tablet (Preview)",
+      "bundleIdentifier": "com.chrissotraidis.emeraldtablet",
+      "developerName": "chrissotraidis",
+      "localizedDescription": "Pharaoh and Cleopatra on the open-source Akhenaten engine, with touch controls. Best on iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/emeraldtablet/HEAD/assets/ios/AppIcon.png",
+      "subtitle": "Pharaoh, best on iPad.",
+      "category": "games",
+      "tintColor": "#1F8A70",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "date": "2026-12-11T14:37:55Z",
+          "downloadURL": "https://github.com/chrissotraidis/emeraldtablet/releases/download/v0.1.1-preview.4/EmeraldTablet-0.1.1-preview.4-unsigned.ipa",
+          "size": 15578285,
+          "buildVersion": "8",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "DaggerPad (Preview)",
+      "bundleIdentifier": "com.chrissotraidis.daggerpad",
+      "developerName": "chrissotraidis",
+      "localizedDescription": "The Elder Scrolls II: Daggerfall through Daggerfall Unity, with touch controls. Designed for iPad. Bring your own game files.",
+      "iconURL": "https://raw.githubusercontent.com/chrissotraidis/daggerpad/HEAD/Assets/Brand/DaggerPadAppIcon.png",
+      "subtitle": "Daggerfall, made for iPad.",
+      "category": "games",
+      "tintColor": "#6B4E9B",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-14T01:48:17Z",
+          "downloadURL": "https://github.com/chrissotraidis/daggerpad/releases/download/v0.1.0-preview.2/DaggerPad-0.1.0-preview.2-unsigned.ipa",
+          "size": 61993962,
+          "buildVersion": "2",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "osu!",
+      "bundleIdentifier": "sh.ppy.osulazer",
+      "developerName": "ppy",
+      "localizedDescription": "The free rhythm game, in its official iOS build.",
+      "iconURL": "https://raw.githubusercontent.com/ppy/osu/HEAD/osu.iOS/AppIcon60x60@2x.png",
+      "subtitle": "Rhythm is just a tap away.",
+      "category": "games",
+      "tintColor": "#FF66AA",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "We don't use Bluetooth.",
+          "NSCameraUsageDescription": "We don't use the camera.",
+          "NSMicrophoneUsageDescription": "We don't use the microphone."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-31T09:52:12Z",
+          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1231.0-lazer/osu.iOS.ipa",
+          "size": 269884865,
+          "buildVersion": "2026.1231.0",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Playport",
+      "bundleIdentifier": "dev.playport.app",
+      "developerName": "playportdev",
+      "localizedDescription": "Runs Windows games on a stock iPhone. Experimental, needs iOS 26 or later. Bring your own games.",
+      "iconURL": "https://raw.githubusercontent.com/playportdev/playport/HEAD/app/Icon/AppIcon.png",
+      "subtitle": "PC games, no streaming.",
+      "category": "games",
+      "tintColor": "#3B6FE0",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Playport advertises a pairing host so this iPhone can set up game debugging without a computer.",
+          "NSPhotoLibraryAddUsageDescription": "Playport saves the screenshots you take from its in-game menu to Photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.0",
+          "date": "2026-11-02T13:37:58Z",
+          "downloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
+          "size": 413322913,
+          "buildVersion": "1",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "LinuxRunner",
+      "bundleIdentifier": "dev.linuxrunner.app",
+      "developerName": "mxhm11cr",
+      "localizedDescription": "Runs ARM64 Linux apps and full desktops on iPhone and iPad.",
+      "iconURL": "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/HEAD/app/Assets.xcassets/AppIcon.appiconset/Icon60x60@3x.png",
+      "subtitle": "Linux apps and desktops.",
+      "category": "utilities",
+      "tintColor": "#F0A500",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Connect Arduino, ESP32 and other boards that offer a Bluetooth serial (UART) link, so Linux programs can use them as /dev/ttyBLE serial ports.",
+          "NSCameraUsageDescription": "Linux programs can take a photo with the iphone photo command; you take each photo yourself.",
+          "NSLocalNetworkUsageDescription": "Allow Linux applications to connect to computers and services on your local network, and pair LinuxRunner with this device for JIT.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Linux programs you run (/dev/location) can read your location, and \"Keep Linux Running in Background\" uses a coarse location session so Linux keeps running while you use other apps. Your location is not stored or sent by LinuxRunner.",
+          "NSLocationAlwaysUsageDescription": "Linux programs you run (/dev/location) can read your location, and \"Keep Linux Running in Background\" uses a coarse location session so Linux keeps running while you use other apps. Your location is not stored or sent by LinuxRunner.",
+          "NSLocationWhenInUseUsageDescription": "Linux programs you run (/dev/location) can read your location, and \"Keep Linux Running in Background\" uses a coarse location session so Linux keeps running while you use other apps. Your location is not stored or sent by LinuxRunner."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.1.3",
+          "date": "2026-11-29T21:07:53Z",
+          "downloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
+          "size": 31815793,
+          "buildVersion": "915",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "DukeX",
+      "bundleIdentifier": "com.mafty.dukex",
+      "developerName": "MaftyManicEMU",
+      "localizedDescription": "An experimental original Xbox emulator built from xemu. Bring your own system files and games.",
+      "iconURL": "https://raw.githubusercontent.com/MaftyManicEMU/DukeX/HEAD/altsource/assets/dukex-icon.png",
+      "subtitle": "Original Xbox emulator.",
+      "category": "games",
+      "tintColor": "#4CAF50",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "DukeX uses Bluetooth to read connected game controller battery information.",
+          "NSBluetoothPeripheralUsageDescription": "DukeX uses Bluetooth to read connected game controller battery information.",
+          "NSCameraUsageDescription": "DukeX can use the front camera to test Xbox Video Chat camera peripheral emulation.",
+          "NSMicrophoneUsageDescription": "DukeX can use the microphone to test Xbox Live Communicator support.",
+          "NSMotionUsageDescription": "DukeX can use device tilt to subtly move animated theme backgrounds."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "date": "2026-06-30T12:54:48Z",
+          "downloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.2/DukeX.v1.0.2.ipa",
+          "size": 20345841,
+          "buildVersion": "102",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "developerName": "InukaAsith",
+      "localizedDescription": "Shares your mouse, keyboard, files, clipboard and screens between your computers and iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/HEAD/.github/assets/icon.png",
+      "subtitle": "Computers and phone, one desk.",
+      "category": "utilities",
+      "tintColor": "#5B7CFA",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "TwinDesk keeps a Bluetooth link to your computer, so its notifications reach you in the background and the session goes on away from Wi-Fi.",
+          "NSCameraUsageDescription": "Use this camera on your computer (its Camera tab and virtual camera), while you let it.",
+          "NSFaceIDUsageDescription": "Confirm it’s you before restarting, shutting down or unlocking a computer of your mesh, or answering a pairing.",
+          "NSLocalNetworkUsageDescription": "TwinDesk finds your computers on this network and connects to them.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
+          "NSLocationWhenInUseUsageDescription": "TwinDesk uses your rough location (no GPS) only to stay connected to your computer while it isn’t on screen. It never stores or sends where you are.",
+          "NSMicrophoneUsageDescription": "Send this microphone’s sound to your computer, while you let it.",
+          "NSPhotoLibraryAddUsageDescription": "To save pictures and videos you receive, and screenshots of the computer's screen.",
+          "NSPhotoLibraryUsageDescription": "Send photos and videos to your computer, and let it show and save them (Photos on the computer, while you have it on)."
+        }
+      },
+      "versions": [
+        {
+          "version": "3.6.5",
+          "date": "2026-12-29T13:11:42Z",
+          "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.6.5/TwinDesk.ipa",
+          "size": 7656922,
+          "buildVersion": "237",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "MacRemote",
+      "bundleIdentifier": "com.eeman1113.macremote",
+      "developerName": "Eeman1113",
+      "localizedDescription": "A touchpad, keyboard and media remote for your Mac over local Wi-Fi. Needs iOS 26.1 or later and a Mac.",
+      "iconURL": "https://raw.githubusercontent.com/Eeman1113/MacRemote/HEAD/Apps/iOS/Support/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "subtitle": "Control your Mac.",
+      "category": "utilities",
+      "tintColor": "#6E6E73",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "MacRemote finds and connects to your Mac on the local network. Nothing leaves your network."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.5.3",
+          "date": "2026-12-29T09:43:07Z",
+          "downloadURL": "https://github.com/Eeman1113/MacRemote/releases/download/v0.5.3/MacRemote.ipa",
+          "size": 1728830,
+          "buildVersion": "8",
+          "minOSVersion": "26.1"
+        }
+      ]
+    },
+    {
+      "name": "Onion Browser",
+      "bundleIdentifier": "com.miketigas.OnionBrowser",
+      "developerName": "Mike Tigas and Guardian Project",
+      "localizedDescription": "A web browser that uses Tor for more privacy. Also on the App Store.",
+      "iconURL": "https://raw.githubusercontent.com/OnionBrowser/OnionBrowser/HEAD/Resources/Media.xcassets/icon-onion-browser.imageset/appicon_256.png",
+      "subtitle": "Browse through Tor.",
+      "category": "utilities",
+      "tintColor": "#7D4698",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Needed to read bridge addresses from displayed QR codes.",
+          "NSFaceIDUsageDescription": "Needed, if you want to unlock the app with Face ID.",
+          "NSPhotoLibraryAddUsageDescription": "Needed to store the selected image to your photos."
+        }
+      },
+      "versions": [
+        {
+          "version": "3.5.0",
+          "date": "2026-12-04T15:23:00Z",
+          "downloadURL": "https://github.com/OnionBrowser/OnionBrowser/releases/download/v3.5.0/OnionBrowser.ipa",
+          "size": 36397930,
+          "buildVersion": "16.508637585",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Musly",
+      "bundleIdentifier": "com.dddevid.musly",
+      "developerName": "dddevid",
+      "localizedDescription": "Plays music from your own server, web streams and local files.",
+      "iconURL": "https://raw.githubusercontent.com/dddevid/Musly/HEAD/assets/Musly%20Icon.png",
+      "subtitle": "Self-hosted music player.",
+      "category": "entertainment",
+      "tintColor": "#E0435C",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "Musly needs access to your music library to browse and play your songs.",
+          "NSBluetoothAlwaysUsageDescription": "Musly uses Bluetooth to send song information and album artwork to your connected audio devices (car stereo, headphones, speakers).",
+          "NSBluetoothPeripheralUsageDescription": "Musly uses Bluetooth to connect to audio devices and display current playing music information.",
+          "NSDocumentsFolderUsageDescription": "Musly needs access to your files to import local music tracks.",
+          "NSLocalNetworkUsageDescription": "Musly uses the local network to discover and connect to Google Cast devices.",
+          "NSMicrophoneUsageDescription": "Musly requires microphone access for certain audio features.",
+          "NSPhotoLibraryAddUsageDescription": "Musly needs permission to save album artwork to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Musly needs access to your photo library to set custom album artwork."
+        }
+      },
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-08T16:59:37Z",
+          "downloadURL": "https://github.com/dddevid/Musly/releases/download/v2.1.0/musly-ios.ipa",
+          "size": 14410784,
+          "buildVersion": "9",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Minidisc",
+      "bundleIdentifier": "com.nohitdev.minidisc",
+      "developerName": "Loriage",
+      "localizedDescription": "A music player for your local files and for Navidrome, Subsonic and OpenSubsonic servers. Needs iOS 26.1 or later.",
+      "iconURL": "https://raw.githubusercontent.com/Loriage/Minidisc/HEAD/assets/app-icon.png",
+      "subtitle": "Navidrome and Subsonic player.",
+      "category": "entertainment",
+      "tintColor": "#4A90D9",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Minidisc needs to access your camera to take pictures for playlist artworks",
+          "NSLocalNetworkUsageDescription": "Minidisc needs access to your local network to connect to your Navidrome or Subsonic server.",
+          "NSPhotoLibraryUsageDescription": "Minidisc needs to access your library to upload pictures for playlists",
+          "NSSiriUsageDescription": "Allow Siri to search your Minidisc library and control music playback."
+        }
+      },
+      "versions": [
+        {
+          "version": "26.11.2",
+          "date": "2026-11-24T10:31:15Z",
+          "downloadURL": "https://github.com/Loriage/Minidisc/releases/download/v26.11.2/Minidisc.ipa",
+          "size": 12303957,
+          "buildVersion": "73",
+          "minOSVersion": "26.1"
+        }
+      ]
+    },
+    {
+      "name": "AerioTV",
+      "bundleIdentifier": "app.molinete.aerio",
+      "developerName": "jonzey231",
+      "localizedDescription": "Plays live TV from servers and playlists that you set up. Comes with no channels. Needs iOS 18 or later.",
+      "iconURL": "https://raw.githubusercontent.com/jonzey231/AerioTV/HEAD/SupportingFiles/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+      "subtitle": "Player for your own IPTV.",
+      "category": "entertainment",
+      "tintColor": "#2D9CDB",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "AerioTV uses the camera only to read QR codes.",
+          "NSLocalNetworkUsageDescription": "AerioTV needs local network access to connect to your media server on your home network, to find and stream to your AirPlay and Google Cast TVs, and to set up AerioTV on another device.",
+          "NSPhotoLibraryUsageDescription": "AerioTV asks for access only when you choose to delete a QR code image you imported."
+        }
+      },
+      "versions": [
+        {
+          "version": "1.8.45",
+          "date": "2026-11-16T15:34:02Z",
+          "downloadURL": "https://github.com/jonzey231/AerioTV/releases/download/v1.8.45/Aerio_iOS_1.8.45.ipa",
+          "size": 24910598,
+          "buildVersion": "4",
+          "minOSVersion": "18.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
